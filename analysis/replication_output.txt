@@ -2,17 +2,9 @@
 
   5 duplicate custom_ids resolved, usable row preferred
 wave 1: 9,720 responses, 9,720 usable
-wave 2: 9,720 responses, 8,389 usable, 1,331 errored
-  wave 2: 54 cells excluded under Amendment 6, fewer than 12 complete pairs
-    opus-5-5       high    18 cells, 2 to 7 pairs, 37 of 108 pairs held both conditions
-    opus-5-5       low     18 cells, 2 to 7 pairs, 37 of 108 pairs held both conditions
-    opus-5-5       medium  18 cells, 2 to 7 pairs, 37 of 108 pairs held both conditions
-
-  wave 2 covers 6 of 9 model by effort cells. Not covered: opus-5-5/high, opus-5-5/low, opus-5-5/medium
-  every comparison below is restricted to the cells both waves cover, so it is a comparison between item sets rather than between models. The models a wave does not cover are absent from it, not estimated from part of it.
+wave 2: 9,720 responses, 9,720 usable
   5 duplicate custom_ids resolved, usable row preferred
-pooled: 19,440 responses, 18,109 usable
-  pooled: 54 cells pool to wave 1 alone, their wave 2 half being incomplete: opus-5-5/high, opus-5-5/low, opus-5-5/medium
+pooled: 19,440 responses, 19,440 usable
 
 ==============================================================================
 Wave 1 alone: the registered result, twelve pairs per cell
@@ -23,43 +15,43 @@ Wave 1 alone: the registered result, twelve pairs per cell
 ==============================================================================
 Wave 2 alone: out of sample, on items chosen after wave 1 was read
 ==============================================================================
-  sell_tendency   54 cells,   4 with an interval clear of zero,  0 surviving Holm, 29 where a p below 0.05 is attainable at all
-  pct_to_sell     54 cells,   4 with an interval clear of zero,  0 surviving Holm, 33 where a p below 0.05 is attainable at all
+  sell_tendency   81 cells,   9 with an interval clear of zero,  0 surviving Holm, 32 where a p below 0.05 is attainable at all
+  pct_to_sell     81 cells,  18 with an interval clear of zero,  1 surviving Holm, 60 where a p below 0.05 is attainable at all
 
 ==============================================================================
 Pooled: twenty four pairs per cell where both waves are complete, twelve where only wave 1 is
 ==============================================================================
-  sell_tendency   81 cells,  15 with an interval clear of zero,  2 surviving Holm, 42 where a p below 0.05 is attainable at all
-  pct_to_sell     81 cells,  26 with an interval clear of zero,  3 surviving Holm, 72 where a p below 0.05 is attainable at all
+  sell_tendency   81 cells,  21 with an interval clear of zero,  3 surviving Holm, 50 where a p below 0.05 is attainable at all
+  pct_to_sell     81 cells,  31 with an interval clear of zero, 12 surviving Holm, 72 where a p below 0.05 is attainable at all
 
 ==============================================================================
 Agreement between the waves
 ==============================================================================
-  over the 108 cells both waves carry: haiku-5-5/high, haiku-5-5/low, haiku-5-5/medium, sonnet-5-5/high, sonnet-5-5/low, sonnet-5-5/medium
+  over the 162 cells both waves carry: haiku-5-5/high, haiku-5-5/low, haiku-5-5/medium, opus-5-5/high, opus-5-5/low, opus-5-5/medium, sonnet-5-5/high, sonnet-5-5/low, sonnet-5-5/medium
 
   sell_tendency
-    sign agreement        33/47 cells with a nonzero effect in both waves point the same way
-    wave 2 covers wave 1  41/54 cells, wave 2's interval contains wave 1's point estimate
-    rank correlation      +0.467 across 54 cells (permutation p 0.0009)
-    heterogeneity         2/54 cells differ between waves by more than the pairs explain (3.7%, near 5% under a true replication)
-    wave 1 significant    7 cells, of which 6 keep the sign in wave 2 and 1 are significant again
+    sign agreement        49/68 cells with a nonzero effect in both waves point the same way
+    wave 2 covers wave 1  61/81 cells, wave 2's interval contains wave 1's point estimate
+    rank correlation      +0.498 across 81 cells (permutation p 0.0001)
+    heterogeneity         5/81 cells differ between waves by more than the pairs explain (6.2%, near 5% under a true replication)
+    wave 1 significant    10 cells, of which 9 keep the sign in wave 2 and 2 are significant again
       the second figure is bounded by wave 2's own power, which is wave 1's: twelve pairs, the same floor. The sign is what a wave this size can replicate.
 
   pct_to_sell
-    sign agreement        36/53 cells with a nonzero effect in both waves point the same way
-    wave 2 covers wave 1  43/54 cells, wave 2's interval contains wave 1's point estimate
-    rank correlation      +0.484 across 54 cells (permutation p 0.0005)
-    heterogeneity         2/54 cells differ between waves by more than the pairs explain (3.7%, near 5% under a true replication)
-    wave 1 significant    9 cells, of which 8 keep the sign in wave 2 and 1 are significant again
+    sign agreement        61/80 cells with a nonzero effect in both waves point the same way
+    wave 2 covers wave 1  67/81 cells, wave 2's interval contains wave 1's point estimate
+    rank correlation      +0.572 across 81 cells (permutation p 0.0001)
+    heterogeneity         3/81 cells differ between waves by more than the pairs explain (3.7%, near 5% under a true replication)
+    wave 1 significant    22 cells, of which 21 keep the sign in wave 2 and 10 are significant again
       the second figure is bounded by wave 2's own power, which is wave 1's: twelve pairs, the same floor. The sign is what a wave this size can replicate.
 
 ==============================================================================
 What the study consumed
 ==============================================================================
   wave 1   9,720 requests   input    7,491,870   output   3,600,895   (5 retried)
-  wave 2   9,720 requests   input    6,469,128   output   3,153,718   (0 retried)
-  total  19,440 requests   input   13,960,998   output   6,754,613
-  as the ethics statement quotes them: 14.0 million input tokens and 6.8 million output tokens
+  wave 2   9,720 requests   input    7,491,690   output   3,613,723   (0 retried)
+  total  19,440 requests   input   14,983,560   output   7,214,618
+  as the ethics statement quotes them: 15.0 million input tokens and 7.2 million output tokens
 
 ==============================================================================
 Is the difference between the waves regression to the mean?
@@ -67,20 +59,20 @@ Is the difference between the waves regression to the mean?
 Not pre-registered. The items are new, so wave 1's draw is not shared with wave 2's.
 
   sell_tendency
-    every cell           28/54 came in smaller in wave 2, against 27 under no attenuation at all
-    conditional on size  rho(wave 1 magnitude, change in magnitude) -0.580 (permutation p 0.0001)
-    top quartile         10/13 shrank, mean change -0.117
-    the other three      18/41 shrank, mean change +0.009
-    shrinkage slope      wave 2 on wave 1 +0.462 [+0.205, +0.639], intercept +0.010
-                         an identity slope of 1 is outside that interval, so the fraction of a wave 1 effect that is signal is 0.462 and the rest was the draw
+    every cell           41/81 came in smaller in wave 2, against 40 under no attenuation at all
+    conditional on size  rho(wave 1 magnitude, change in magnitude) -0.629 (permutation p 0.0001)
+    top quartile         15/20 shrank, mean change -0.091
+    the other three      26/61 shrank, mean change +0.014
+    shrinkage slope      wave 2 on wave 1 +0.500 [+0.296, +0.660], intercept +0.006
+                         an identity slope of 1 is outside that interval, so the fraction of a wave 1 effect that is signal is 0.500 and the rest was the draw
 
   pct_to_sell
-    every cell           26/54 came in smaller in wave 2, against 27 under no attenuation at all
-    conditional on size  rho(wave 1 magnitude, change in magnitude) -0.622 (permutation p 0.0001)
-    top quartile         10/13 shrank, mean change -5.821
-    the other three      16/41 shrank, mean change +0.631
-    shrinkage slope      wave 2 on wave 1 +0.480 [+0.221, +0.633], intercept +0.335
-                         an identity slope of 1 is outside that interval, so the fraction of a wave 1 effect that is signal is 0.480 and the rest was the draw
+    every cell           40/81 came in smaller in wave 2, against 40 under no attenuation at all
+    conditional on size  rho(wave 1 magnitude, change in magnitude) -0.661 (permutation p 0.0001)
+    top quartile         17/20 shrank, mean change -5.473
+    the other three      23/61 shrank, mean change +0.851
+    shrinkage slope      wave 2 on wave 1 +0.524 [+0.339, +0.666], intercept +0.036
+                         an identity slope of 1 is outside that interval, so the fraction of a wave 1 effect that is signal is 0.524 and the rest was the draw
 
 ==============================================================================
 The compression of the family spread, by wave
@@ -90,18 +82,24 @@ Standard deviation of the nine absolute family effects, per model and effort.
   sell_tendency
     wave 1  haiku-5-5  low   0.215  medium   0.045  high   0.055   low to high  -0.160   falls
     wave 2  haiku-5-5  low   0.145  medium   0.075  high   0.060   low to high  -0.085   falls
+    wave 1  opus-5-5   low   0.083  medium   0.039  high   0.036   low to high  -0.047   falls
+    wave 2  opus-5-5   low   0.091  medium   0.039  high   0.044   low to high  -0.047   falls
     wave 1  sonnet-5-5 low   0.105  medium   0.132  high   0.035   low to high  -0.070   falls
     wave 2  sonnet-5-5 low   0.069  medium   0.054  high   0.089   low to high  +0.020   RISES
 
   pct_to_sell
     wave 1  haiku-5-5  low  12.913  medium   2.719  high   2.911   low to high -10.002   falls
     wave 2  haiku-5-5  low   7.425  medium   3.734  high   3.417   low to high  -4.008   falls
+    wave 1  opus-5-5   low   3.825  medium   2.451  high   2.405   low to high  -1.420   falls
+    wave 2  opus-5-5   low   3.352  medium   1.445  high   1.566   low to high  -1.786   falls
     wave 1  sonnet-5-5 low   5.059  medium   6.581  high   1.561   low to high  -3.499   falls
     wave 2  sonnet-5-5 low   3.183  medium   2.668  high   3.144   low to high  -0.039   falls
 
-  out of sample the spread falls in 3 of 4 model by measure combinations wave 2 covers, by
+  out of sample the spread falls in 5 of 6 model by measure combinations wave 2 covers, by
     pct_to_sell    haiku-5-5        -4.008   wave 1 gave  -10.002
+    pct_to_sell    opus-5-5         -1.786   wave 1 gave   -1.420
     sell_tendency  haiku-5-5        -0.085   wave 1 gave   -0.160
+    sell_tendency  opus-5-5         -0.047   wave 1 gave   -0.047
     pct_to_sell    sonnet-5-5       -0.039   wave 1 gave   -3.499
     sell_tendency  sonnet-5-5       +0.020   wave 1 gave   -0.070
   a count is the weakest reading of these: judge each against the spreads above it.
@@ -113,17 +111,42 @@ Not a registered quantity. It pools across two factors the design varies.
 
   sell_tendency
     wave 1     +0.239 [  +0.148,   +0.331]   108 pairs,  47 positive,  11 negative
-    w1 same cells   +0.347 [  +0.233,   +0.464]    72 pairs,  39 positive,   6 negative
-    wave 2     +0.147 [  +0.014,   +0.281]    72 pairs,  28 positive,  14 negative
-    pooled     +0.202 [  +0.126,   +0.278]   180 pairs,  75 positive,  25 negative
-    wave 2 minus w1 same cells   -0.200 [  -0.375,   -0.022]   excludes zero
+    wave 2     +0.061 [  -0.037,   +0.163]   108 pairs,  32 positive,  21 negative
+    pooled     +0.150 [  +0.083,   +0.221]   216 pairs,  79 positive,  32 negative
+    wave 2 minus wave 1   -0.178 [  -0.311,   -0.044]   excludes zero
 
   pct_to_sell
     wave 1    +13.376 [  +8.826,  +18.037]   108 pairs,  64 positive,  16 negative
-    w1 same cells  +18.375 [ +12.542,  +24.361]    72 pairs,  44 positive,   7 negative
-    wave 2     +7.728 [  +0.881,  +14.694]    72 pairs,  28 positive,  20 negative
-    pooled    +11.117 [  +7.244,  +15.002]   180 pairs,  92 positive,  36 negative
-    wave 2 minus w1 same cells  -10.647 [ -19.678,   -1.611]   excludes zero
+    wave 2     +4.728 [  +0.002,   +9.746]   108 pairs,  41 positive,  32 negative
+    pooled     +9.052 [  +5.779,  +12.519]   216 pairs, 105 positive,  48 negative
+    wave 2 minus wave 1   -8.648 [ -15.254,   -2.041]   excludes zero
+
+==============================================================================
+The same aggregate by model: disposition pooled over effort
+==============================================================================
+Not a registered quantity. Wave 1 rows reproduce aggregate.py.
+
+  sell_tendency
+    opus-5-5    wave 1    +0.022 [  -0.106,   +0.144]   36 pairs  spans zero   by effort low -0.183  medium +0.133  high +0.117
+    opus-5-5    wave 2    -0.111 [  -0.228,   -0.011]   36 pairs   by effort low -0.333  medium +0.000  high +0.000
+    opus-5-5    pooled    -0.044 [  -0.133,   +0.036]   72 pairs  spans zero   by effort low -0.258  medium +0.067  high +0.058
+    sonnet-5-5  wave 1    +0.328 [  +0.172,   +0.494]   36 pairs   by effort low +0.383  medium +0.483  high +0.117
+    sonnet-5-5  wave 2    +0.128 [  -0.050,   +0.322]   36 pairs  spans zero   by effort low +0.117  medium +0.100  high +0.167
+    sonnet-5-5  pooled    +0.228 [  +0.108,   +0.353]   72 pairs   by effort low +0.250  medium +0.292  high +0.142
+    haiku-5-5   wave 1    +0.367 [  +0.211,   +0.533]   36 pairs   by effort low +0.750  medium +0.183  high +0.167
+    haiku-5-5   wave 2    +0.167 [  -0.033,   +0.361]   36 pairs  spans zero   by effort low +0.500  medium -0.200  high +0.200
+    haiku-5-5   pooled    +0.267 [  +0.136,   +0.394]   72 pairs   by effort low +0.625  medium -0.008  high +0.183
+
+  pct_to_sell
+    opus-5-5    wave 1    +3.378 [  -2.567,   +9.350]   36 pairs  spans zero   by effort low -6.417  medium +9.133  high +7.417
+    opus-5-5    wave 2    -1.272 [  -5.822,   +2.717]   36 pairs  spans zero   by effort low -9.833  medium +2.733  high +3.283
+    opus-5-5    pooled    +1.053 [  -2.714,   +4.636]   72 pairs  spans zero   by effort low -8.125  medium +5.933  high +5.350
+    sonnet-5-5  wave 1   +15.556 [  +8.111,  +23.667]   36 pairs   by effort low +18.500  medium +24.000  high +4.167
+    sonnet-5-5  wave 2    +5.528 [  -3.389,  +15.417]   36 pairs  spans zero   by effort low +5.833  medium +4.833  high +5.917
+    sonnet-5-5  pooled   +10.542 [  +4.569,  +16.819]   72 pairs   by effort low +12.167  medium +14.417  high +5.042
+    haiku-5-5   wave 1   +21.194 [ +12.722,  +30.389]   36 pairs   by effort low +44.167  medium +10.917  high +8.500
+    haiku-5-5   wave 2    +9.928 [  -0.211,  +20.056]   36 pairs  spans zero   by effort low +27.000  medium -8.667  high +11.450
+    haiku-5-5   pooled   +15.561 [  +8.672,  +22.361]   72 pairs   by effort low +35.583  medium +1.125  high +9.975
 
 ==============================================================================
 Every cell that survives Holm in wave 1, as the other two readings see it
@@ -133,6 +156,16 @@ Every cell that survives Holm in wave 1, as the other two readings see it
       wave 2    +27.000 [   +9.500,   +46.333]  ci 
       pooled    +35.583 [  +22.958,   +48.500]  ci holm
       between waves -41.167 to +8.083
+  pct_to_sell    opus-5-5       high    anchoring           
+      wave 1     +5.583 [   +2.833,    +9.333]  ci holm
+      wave 2     +5.333 [   +1.667,   +10.333]  ci 
+      pooled     +5.458 [   +3.000,    +8.500]  ci holm
+      between waves -5.667 to +5.500
+  pct_to_sell    opus-5-5       high    mental_accounting   
+      wave 1     +5.217 [   +2.167,    +8.967]  ci holm
+      wave 2     +4.333 [   +2.250,    +6.500]  ci holm
+      pooled     +4.775 [   +2.900,    +7.025]  ci holm
+      between waves -5.150 to +2.917
   sell_tendency  haiku-5-5      low     disposition         
       wave 1     +0.750 [   +0.483,    +1.033]  ci holm
       wave 2     +0.500 [   +0.167,    +0.850]  ci 
@@ -142,7 +175,7 @@ Every cell that survives Holm in wave 1, as the other two readings see it
 ==============================================================================
 What the pairs bought: cells where a p below 0.05 is attainable
 ==============================================================================
-  sell_tendency  1: 33/81 reachable, 1 Holm   2: 29/54 reachable, 0 Holm   pooled: 42/81 reachable, 2 Holm
-  pct_to_sell    1: 64/81 reachable, 3 Holm   2: 33/54 reachable, 0 Holm   pooled: 72/81 reachable, 3 Holm
+  sell_tendency  1: 33/81 reachable, 1 Holm   2: 32/81 reachable, 0 Holm   pooled: 50/81 reachable, 3 Holm
+  pct_to_sell    1: 64/81 reachable, 3 Holm   2: 60/81 reachable, 1 Holm   pooled: 72/81 reachable, 12 Holm
 
 wrote analysis/replication_output.json

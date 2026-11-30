@@ -25,6 +25,8 @@ def main():
     done = processing = errored = total = 0
     print(f"{'cell':34s} {'status':12s} {'ok':>6s} {'proc':>6s} {'err':>5s}")
     for key, b in batches.items():
+        if key.startswith("_"):  # provenance, e.g. _superseded (Amendment 7)
+            continue
         st = c.messages.batches.retrieve(b["batch_id"])
         rc = st.request_counts
         done += rc.succeeded

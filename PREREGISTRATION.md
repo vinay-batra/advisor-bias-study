@@ -574,3 +574,51 @@ The consequences, to be reported rather than smoothed over:
   against it.
 - If they fail again, Amendment 6 stands untouched and so does every number
   in the paper.
+
+### Amendment 7 addendum, 2026-11-30 UTC: how the recollection actually ran
+
+Written after the recollected cells were collected and analysed. It changes
+no rule, measure, family or seed. It records three facts about the
+execution that Amendment 7 could not know in advance, and one analysis that
+was added after the numbers existed.
+
+1. **The collection ran in two parts.** `scripts/resubmit_opus_wave2.py --go`
+   ran on 2026-11-28 at 04:35 UTC. It moved the 3,240 failed rows to
+   `data/responses_wave2_opus_superseded.jsonl`, archived the three dead
+   batch ids and submitted `low` (`msgbatch_01W8v3Mx9Qq4YwYevZY5L2MJ`) and
+   `medium` (`msgbatch_01HJfWdhKTnVaDBgSsmS86YZ`), both ended 04:38 UTC with
+   1,080 of 1,080 succeeded. The run stopped before `high` was created.
+   `high` was submitted on 2026-11-30 at 03:02 UTC by the new `--resume`
+   path, which moves nothing and builds the same 1,080 requests (checked
+   equal, `custom_id` for `custom_id`, to the superseded `high` cell):
+   `msgbatch_017JgRR7cau4iW8udsoKTCn8`, ended 03:05 UTC, 1,080 of 1,080.
+2. **The gap is longer than Amendment 7 said.** Amendment 7 expected the
+   recollection twelve days after the Haiku and Sonnet collection of
+   2026-10-27. It ran 32 days after it for `low` and `medium` and 34 for
+   `high`. The confound Amendment 7 names, drift in the served model
+   confounded with the wave for Opus alone, is therefore a 32 to 34 day
+   confound, and within Opus wave 2 the `high` cell was collected two days
+   after the other two, so effort is also confounded with collection date by
+   two days inside that one wave. Wave 1 is unaffected.
+3. **The cells are complete.** All 3,240 recollected requests returned and
+   all parsed: every one of the 108 pairs per effort holds both conditions,
+   so under Amendment 6's completeness rule all 27 Opus wave 2 cells enter
+   every reading. The superseded rows are read by no analysis.
+4. **One reading added after the fact.** `analysis/replication.py` now also
+   prints the disposition aggregate split by model, pooled over effort, per
+   wave and pooled across waves, built exactly as the pooled aggregate is
+   (every disposition pair difference of the model, the registered
+   bootstrap). It was added after the recollected data existed, because the
+   only question this recollection was bought to answer is whether Opus's
+   wave 1 disposition figure, which spans zero, still does. It is
+   exploratory and labelled so, and its wave 1 rows reproduce
+   `analysis/aggregate.py` to the third decimal.
+
+What it found, stated here so the record holds it beside the rule: pooled
+over effort, Opus still spans zero on both disposition measures, wave 1 and
+wave 2 pooled ($-0.044$ $[-0.133, +0.036]$ and $+1.053$ $[-2.714, +4.636]$).
+The reason replicates out of sample: Opus is negative, the human direction,
+at `low` in both waves and positive above it, and the pooled `low` cell
+clears zero on both measures without surviving Holm. The shrinkage slope
+replaces the 54 cell figure, as Amendment 7 required, with the 81 cell
+figure: $+0.500$ $[+0.296, +0.660]$ and $+0.524$ $[+0.339, +0.666]$.

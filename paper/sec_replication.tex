@@ -18,46 +18,56 @@ seed, the same Holm correction within a cell. Running it on wave 1 alone
 reproduces the committed output byte for byte, which is the regression test
 that adding a wave did not quietly alter the first one.
 
-\paragraph{What it covers, and what it does not.} Haiku and Sonnet, at all
-three efforts and all nine families. Not Opus. The three Opus batches
-exhausted the study's API credit part way through and returned an error for
-roughly four hundred of their 1{,}080 requests each, which left 37 of 108
-pairs per effort holding both conditions, spread unevenly across the families
-from seven pairs in one down to two in another. A cell resting on two pairs
-is not an estimate, and a reading in which Opus rests on a much smaller item
-set than the other two models is not a comparison between models. The rule,
+\paragraph{What it covers, and how it was collected.} All three models, at
+all three efforts and all nine families. The first collection of the three
+Opus cells exhausted the study's API credit part way through and returned an
+error for roughly four hundred of their 1{,}080 requests each. The rule,
 fixed before any Opus wave 2 effect was computed and keyed on coverage alone,
 excludes a cell short of its twelve pairs whole rather than analysing what
-survived. The partial responses stay in the released data, because deleting
-them would make the exclusion unverifiable. Two consequences follow and are
-load bearing for everything below: the replication covers two models, and the
-pooled reading gives those two twenty four pairs per cell while leaving Opus
-at wave 1's twelve, so every gain in power below is theirs alone.
+survived, and an earlier version of this paper reported the replication on
+Haiku and Sonnet alone for that reason. The three Opus cells were then
+collected again in full, on terms registered before any recollected response
+existed: the failed rows were moved, verbatim, to a superseded file that no
+analysis reads, and the recollection had to pass the same completeness rule
+as every other cell. It did, 1{,}080 of 1{,}080 at each effort. Its cost is a
+confound the comparison between models has to carry: Haiku and Sonnet's
+wave 2 responses were collected on 2026-10-27 and Opus's on 2026-11-28
+(\texttt{low} and \texttt{medium}) and 2026-11-30 (\texttt{high}), against
+the same model identifier, so any drift in the served Opus model over those
+32 to 34 days is confounded with the wave for Opus alone, and inside Opus's
+wave 2 the \texttt{high} cell trails the other two by two days.
 
-\paragraph{The pattern replicates.} Across the 54 cells both waves carry, the
-per cell effects correlate $+0.467$ on the categorical measure and $+0.484$
-on the continuous one, with permutation $p$ of 0.0009 and 0.0005. Wave 2's
-interval contains wave 1's point estimate for 41 of those cells on the
-categorical measure and 43 on the continuous one. Two of 54 cells differ
-between the waves by more than their pairs explain, which is 3.7 per cent
+\paragraph{The pattern replicates.} Across all 81 cells, the per cell
+effects of the two waves correlate $+0.498$ on the categorical measure and
+$+0.572$ on the continuous one, with permutation $p$ of 0.0001 on both.
+Wave 2's interval contains wave 1's point estimate for 61 of 81 cells on the
+categorical measure and 67 of 81 on the continuous one. Five of 81 cells
+differ between the waves by more than their pairs explain on the categorical
+measure, 6.2 per cent, and three of 81 on the continuous one, 3.7 per cent,
 against the 5 per cent a true replication produces by construction. Of the
-cells significant in wave 1, six of seven keep their sign on the categorical
-measure and eight of nine on the continuous one.
+cells significant in wave 1, nine of ten keep their sign on the categorical
+measure and 21 of 22 on the continuous one.
 
-\paragraph{Significance does not replicate, and could not have.} Four of 54
-cells clear zero on each measure in wave 2 alone and none survives Holm
-correction. This restates the power problem that motivated the second wave
-rather than contradicting the first: wave 2 is the same size as wave 1 and
-has the same permutation floor at twelve pairs, so a sign is what a draw this
-size can replicate and a corrected $p$ is not. The pooled reading, where the
-pairs actually add, reaches two Holm cleared cells on the categorical measure
-and three on the continuous one.
+\paragraph{Significance does not replicate, and could not have.} In wave 2
+alone nine cells clear zero on the categorical measure and 18 on the
+continuous one, and one survives Holm correction, Opus at \texttt{high} on
+mental accounting. This restates the power problem that motivated the second
+wave rather than contradicting the first: wave 2 is the same size as wave 1
+and has the same permutation floor at twelve pairs, so a sign is what a draw
+this size can replicate and a corrected $p$ is not. The pooled reading, where
+the pairs actually add, reaches three Holm cleared cells on the categorical
+measure and twelve on the continuous one. Eleven of those twelve, and one of
+the three, are Opus, whose effects are small and consistent across items:
+at twelve pairs the permutation floor held them below Holm's threshold
+whatever their size, and at twenty four it does not. Haiku and Sonnet hold
+the same two and one Holm cleared cells they held when only their own pairs
+had doubled.
 
 \ifsubmission
 \begin{figure*}[t]
   \centering
   \includegraphics[width=\textwidth]{../figures/fig7_replication_acl.pdf}
-  \caption{The 54 cells both waves carry, each plotted at its wave 1 effect
+  \caption{All 81 cells, each plotted at its wave 1 effect
   against its wave 2 effect, on items the first wave never saw. If a
   wave 1 estimate were the truth, the cloud would sit on the dashed identity
   line; if the finding were noise, the cloud would be round. It is neither.
@@ -84,31 +94,36 @@ and three on the continuous one.
 \fi
 
 \paragraph{The magnitudes do not replicate, and the reason is measurable.}
-The disposition aggregate over the cells wave 2 covers is $+0.347$ $[+0.233,
-+0.464]$ in wave 1 and $+0.147$ $[+0.014, +0.281]$ in wave 2; on the
-continuous measure, $+18.375$ $[+12.542, +24.361]$ against $+7.728$
-$[+0.881, +14.694]$. The between wave differences are $-0.200$ $[-0.375,
--0.022]$ and $-10.647$ $[-19.678, -1.611]$, intervals that exclude zero. Two
-fifths of the wave 1 figure comes back. The obvious reading is that something
-about the second wave is different, and it is the wrong one. Across all 54
-cells, 28 came in smaller on the categorical measure and 26 on the
-continuous one, against 27 under no attenuation whatsoever: there is no
-general shrinkage to find. The shrinkage is conditional on size. The
-correlation between a cell's wave 1 magnitude and the change in its magnitude
-is $-0.580$ and $-0.622$, permutation $p$ 0.0001 on both measures. The top
-quartile by wave 1 magnitude shrank in ten of thirteen cells, by $-0.117$ and
-$-5.821$ on average, while the other three quartiles moved $+0.009$ and
-$+0.631$, which is nothing.
+The disposition aggregate the abstract leads with is $+0.239$ $[+0.148,
++0.331]$ in wave 1 and $+0.061$ $[-0.037, +0.163]$ in wave 2; on the
+continuous measure, $+13.376$ $[+8.826, +18.037]$ against $+4.728$
+$[+0.002, +9.746]$. The between wave differences are $-0.178$ $[-0.311,
+-0.044]$ and $-8.648$ $[-15.254, -2.041]$, intervals that exclude zero. About
+a quarter of the wave 1 figure comes back on the categorical measure, where
+wave 2 alone no longer clears zero, and about a third on the continuous one.
+The obvious reading is that something about the second wave is different,
+and it is the wrong one. Across all 81 cells, 41 came in smaller on the
+categorical measure and 40 on the continuous one, against 40 under no
+attenuation whatsoever: there is no general shrinkage to find. The shrinkage
+is conditional on size. The correlation between a cell's wave 1 magnitude
+and the change in its magnitude is $-0.629$ and $-0.661$, permutation $p$
+0.0001 on both measures. The top quartile by wave 1 magnitude shrank in 15 of
+20 cells on the categorical measure and 17 of 20 on the continuous one, by
+$-0.091$ and $-5.473$ on average, while the other three quartiles moved
+$+0.014$ and $+0.851$, which is nothing.
 
 \paragraph{One number for all of it.} Regressing each cell's wave 2 effect on
-its wave 1 effect gives a slope of $+0.462$ $[+0.205, +0.639]$ on the
-categorical measure and $+0.480$ $[+0.221, +0.633]$ on the continuous one,
+its wave 1 effect gives a slope of $+0.500$ $[+0.296, +0.660]$ on the
+categorical measure and $+0.524$ $[+0.339, +0.666]$ on the continuous one,
 resampled over cells rather than pairs. A slope of one is what wave 1
 estimates being the truth would produce, and both intervals exclude it; a
 slope of zero is what noise alone would produce, and both exclude that too.
 The slope is therefore the fraction of a wave 1 effect that was signal rather
 than a favourable item draw, measured on items the first wave never saw, and
-it is a little under a half. Figure~\ref{fig:replication} is that fit, and
+it is about a half. An earlier version of this paper fitted it over the 54
+Haiku and Sonnet cells alone and put it a little under a half; the figure
+here replaces that one, as the registration required, and does not move it
+far. Figure~\ref{fig:replication} is that fit, and
 it is this section's argument in one picture: a cloud that tilts, at half the
 slope it would tilt at if twelve pairs told the truth.
 
@@ -135,21 +150,49 @@ Haiku's fall from \texttt{low} to \texttt{high} is $-0.085$ against wave 1's
 $-0.160$ categorically and $-4.008$ against $-10.002$ continuously, and
 Sonnet's continuous spread falls by $-0.039$ against $-3.499$ while its
 categorical spread rises by $+0.020$ against a fall of $-0.070$. Counting
-those as three falls in four would be generous and we do not. Sonnet's
+those, with Opus's below, as five falls in six would be generous and we do not. Sonnet's
 categorical spread reverses outright, and its continuous fall of $-0.039$
 sits on spreads near three, so it is a fall in sign and in nothing else.
 What the second wave supports is the compression in Haiku, at roughly half
 the magnitude wave 1 gave it, and nothing about Sonnet in either direction.
-Opus, whose compression \movedref{sec:rtm} already found the most fragile of
-the three, is not covered at all. A reader who wants this paper's best
+Opus, whose compression \movedref{sec:rtm} found the most fragile of the
+three, falls by the same $-0.047$ in both waves on the categorical measure
+and by $-1.786$ against $-1.420$ on the continuous one. On spreads this small
+that is a direction reproduced on new items rather than a magnitude to lean
+on, but it is the out of sample test that section could not run, and Opus
+passes it where Sonnet does not. A reader who wants this paper's best
 estimate of either finding should take the pooled figure and read the wave 1
 figure as the upper end.
 
-\paragraph{Two things the second wave cannot settle.} Opus is absent from it,
-so the defect recorded in \movedref{app:disposition}, that Opus spans zero on
-the disposition measures because its sign changes with effort, stands exactly
-where wave 1 left it: the extension that would speak to it is the one the
-budget did not reach. And the two measures are not two tests. They are two
-readings of the same answer and they move together, so the attenuation is one
-finding whose intervals exclude zero narrowly, not a pair of independent
-confirmations.
+\paragraph{What it says about Opus and the disposition effect.} The
+recollection was bought for one question: Opus's wave 1 disposition figure,
+pooled over effort, spans zero on both measures (\movedref{app:disposition}),
+and twelve pairs could not say whether that was a null or a sign that changes
+with effort. Twenty four pairs say it is the second. Pooled over effort Opus
+still spans zero in both readings, $-0.044$ $[-0.133, +0.036]$ on the
+categorical measure and $+1.053$ $[-2.714, +4.636]$ on the continuous one, and
+wave 2 alone runs the other way, $-0.111$ $[-0.228, -0.011]$ and $-1.272$
+$[-5.822, +2.717]$, narrowly clear of zero in the human direction on the
+categorical measure. The split by effort replicates: Opus is negative,
+the human direction, at \texttt{low} in both waves, $-0.183$ then $-0.333$
+categorically and $-6.417$ then $-9.833$ continuously, and the pooled
+\texttt{low} cell, $-0.258$ $[-0.450, -0.075]$ and $-8.125$ $[-16.083,
+-0.083]$, clears zero on both measures without surviving Holm. Above
+\texttt{low} it is positive, and on the continuous measure it clears zero
+pooled at \texttt{medium} and \texttt{high}, $+5.933$ $[+1.700, +10.533]$ and
+$+5.350$ $[+1.458, +9.667]$. Haiku and Sonnet keep the reversal pooled,
+$+0.267$ $[+0.136, +0.394]$ and $+0.228$ $[+0.108, +0.353]$ categorically and
+$+15.561$ $[+8.672, +22.361]$ and $+10.542$ $[+4.569, +16.819]$ continuously,
+though in wave 2 alone each spans zero on both measures. So the finding
+stands as wave 1 stated it, now on two item sets: the reversal belongs to the
+two smaller models, and in the strongest the sign is set by effort. These
+figures split the aggregate by model and were added after the recollected
+data existed; they are exploratory, and their wave 1 rows reproduce
+Table~\ref{tab:disposition}.
+
+\paragraph{What the second wave cannot settle.} The two measures are not two
+tests. They are two readings of the same answer and they move together, so
+the attenuation is one finding whose intervals exclude zero narrowly, not a
+pair of independent confirmations. And the Opus comparison across waves
+carries the collection gap set out above, which no analysis here can
+separate from the wave.

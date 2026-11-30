@@ -95,11 +95,56 @@ def price(move):
     return n, mi, mo, (n * mi / 1e6 * PRICE_IN / 2 + n * mo / 1e6 * PRICE_OUT / 2)
 
 
+def resume():
+    """Submit the Opus cells a --go run did not reach.
+
+    The Nov 28 2026 --go moved the rows and submitted `low` and `medium`, then
+    stopped before `high` was created. The move must not run twice (it would
+    append the already-moved rows to the superseded file again), so this path
+    only builds and submits the missing cells, with the same requests.
+    """
+    require_amendment()
+    w = wave_paths(WAVE)
+    with open(w["batches"]) as f:
+        state = json.load(f)
+    if not state.get("_superseded"):
+        raise SystemExit("no _superseded record: run --go first, not --resume")
+    with open(w["responses"]) as f:
+        if any(json.loads(l).get("model") == MODEL for l in f):
+            raise SystemExit(f"{MODEL} rows are already in {w['responses']}")
+    missing = [e for e in config.EFFORTS if f"{MODEL}|{e}" not in state]
+    if not missing:
+        print("every Opus cell already has a resubmitted batch")
+        return 0
+    items = load_items(w["items"])
+    cli = client()
+    model_idx = config.MODELS.index(MODEL)
+    for effort in missing:
+        reqs = build_requests(items, model_idx, MODEL, effort,
+                              config.N_TRIALS, w["id_offset"])
+        batch = cli.messages.batches.create(requests=reqs)
+        state[f"{MODEL}|{effort}"] = {
+            "batch_id": batch.id, "model": MODEL, "effort": effort,
+            "trials": config.N_TRIALS, "n_requests": len(reqs), "wave": WAVE,
+            "resubmission": True,
+        }
+        with open(w["batches"], "w") as f:
+            json.dump(state, f, indent=2)
+        print(f"submitted {MODEL}|{effort}: {batch.id} ({len(reqs):,} requests)")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--go", action="store_true",
                     help="actually move the rows and submit the batches")
+    ap.add_argument("--resume", action="store_true",
+                    help="after a --go that stopped part way: submit only the "
+                         "Opus cells with no resubmitted batch, moving nothing")
     args = ap.parse_args()
+
+    if args.resume:
+        return resume()
 
     w, keep, move = split_rows()
     quoted = price(move)

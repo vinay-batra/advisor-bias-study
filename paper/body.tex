@@ -14,19 +14,20 @@ gain, $+0.239$ $[+0.148, +0.331]$ on the categorical measure and $+13.4$
 $[+8.8, +18.0]$ percentage points of the position, where the pre-registered
 prediction was negative, though the reversal is carried by the two smaller
 models and appears in the strongest only as effort rises. A second wave of
-9{,}720 responses on two of those models reproduces the pattern at half that
+9{,}720 responses on fresh items reproduces the pattern at half that
 magnitude, which we measure to be regression to the mean rather than a
-failure to replicate: the slope of wave 2 on wave 1 across cells is $+0.46$
-and $+0.48$, so a little under half of a first-wave effect was the item draw
-rather than the model, and the waves pool to $+0.202$ $[+0.126, +0.278]$. Reasoning effort reduces the absolute effect in all
+failure to replicate: the slope of wave 2 on wave 1 across cells is $+0.50$
+and $+0.52$, so half of a first-wave effect was the item draw, the waves
+pool to $+0.150$ $[+0.083, +0.221]$, and the strongest model's sign change
+with effort recurs. Reasoning effort reduces the absolute effect in all
 nine qualifying confirmatory cases, against a shuffled-label null of 0.0125
 rather than the $2^{-9}$ a count would suggest. It does so by compressing the
 spread of bias magnitudes across families rather than by lowering their mean:
 the mean falls detectably in the strongest model alone, while the compression
 itself is clearest in the weakest, where no shuffle in 2{,}000 reproduces it,
 and is inseparable from sampling error in the strongest. The second wave
-roughly halves that compression in the weakest model and loses it in the
-other. The exogenous manipulation is what makes this
+roughly halves that compression in the weakest model, repeats it in the
+strongest and loses it in the third. The exogenous manipulation is what makes this
 visible. Measured the observational way on the same responses, with output
 tokens standing in for displayed deliberation, more reasoning goes with
 \textit{more} bias between items and with nothing at all within an item. We
@@ -751,10 +752,9 @@ the effect; the remedy they point to is more items per family.
 
 \ifsubmission
 That remedy was taken, and it localises the attenuation the abstract
-reports. Per cell effects correlate $+0.467$ and $+0.484$ over the 54 cells
-both waves carry, none of the shrinkage is design wide, and the slope of
-wave 2 on wave 1 is $+0.462$ and $+0.480$: a little under half of a wave 1
-effect was real and the rest was the item draw
+reports. Per cell effects correlate $+0.498$ and $+0.572$ over all 81
+cells, none of the shrinkage is design wide, and the slope of wave 2 on
+wave 1 is $+0.500$ and $+0.524$: about half of a wave 1 effect was real and the rest was the item draw
 (Appendix~\ref{app:replication}).
 \else
 \input{sec_replication}
@@ -831,7 +831,7 @@ one held above it, on both measures, where the pre-registered prediction
 taken from the human literature was negative in both. Pooled over effort the
 margin is wide in the two smaller models; in Opus it is indistinguishable
 from zero, because the sign changes with effort, negative at \texttt{low} and
-positive above it (\movedref{app:disposition}). Two measurements already point away from the
+positive above it in both waves (\movedref{app:disposition}). Two measurements already point away from the
 human direction without agreeing on how far, a reversal in
 \citet{malberg2025comprehensive} and an absence near zero in
 \citet{yee2026calibrating}; this is the first of either under decision
@@ -850,8 +850,8 @@ count overstates the evidence: the shuffled label null for the pattern is
 reduces, where it reduces anything, is the spread of bias magnitudes across
 families, the largest effects collapsing while the small ones hold or drift
 slightly upward. Whether the mean falls with it depends on the model,
-detectably only in Opus, and the second wave keeps the compression only in
-Haiku (\movedref{sec:replication}). The
+detectably only in Opus, and the second wave keeps the compression in Haiku
+and Opus but not Sonnet (\movedref{sec:replication}). The
 mechanism is uneven in the same direction (\movedref{sec:rtm}): large in
 Haiku, where it survives both a correction for sampling error and a placebo
 no shuffle of the effort labels reached, and in Opus a fall in a spread whose
@@ -910,7 +910,7 @@ failure of coherence rather than of bias whose fix was more effort.
 
 \paragraph{Reproducibility.} Prompts, generator seed, raw responses and analysis code are available at
 \repourl. The pre-registration was committed before the first API call and
-amended seven times, three of them after results had been read;
+amended eight times, four of them after results had been read;
 Appendix~\ref{app:repro} dates every amendment and names the deterministic
 script behind each number here.
 
@@ -1022,9 +1022,10 @@ script behind each number here.
 \label{app:repro}
 The confirmatory set is 9{,}720 responses, one row per \texttt{custom\_id}, in
 \texttt{data/responses.jsonl}, and the replication wave is a further 9{,}720
-rows in \texttt{data/responses\_wave2.jsonl}, the partial Opus rows that
-\movedref{app:replication} excludes included, so that the exclusion can be
-checked. Pilot data are in \texttt{data/pilot/} and are never pooled with
+rows in \texttt{data/responses\_wave2.jsonl}. The partial Opus rows of its
+first collection, which \movedref{app:replication} describes, are kept verbatim
+in \texttt{data/\allowbreak responses\_\allowbreak wave2\_\allowbreak opus\_\allowbreak superseded.jsonl}, read by no
+analysis, so that their replacement can be checked. Pilot data are in \texttt{data/pilot/} and are never pooled with
 either. The scripts under \texttt{analysis/} reproduce the
 paper: \texttt{analyze.py} every pre-registered number in
 Section~\ref{sec:results} from that file; \texttt{exploratory.py} those
@@ -1048,8 +1049,12 @@ analysis code before the data landed. Amendments 4, 5 and 6, all 2026-10-27,
 came after results had been read: 4 declares the reason-text analysis
 exploratory, 5 declares that the replication wave was decided on after seeing
 wave 1, and 6 fixes the completeness rule that excludes the three partial
-Opus cells, written before any of their effects were computed. Each is dated
-in place and states what it changed and what it left alone.
+Opus cells, written before any of their effects were computed. Amendment 7,
+2026-11-08 and so also after results had been read, fixed in advance how
+those cells would be collected again, before any recollected response
+existed; its dated addendum records how the collection actually ran and the
+one reading added once its data existed. Each is dated in place and states
+what it changed and what it left alone.
 
 \section{Full prompt battery}
 \label{app:battery}

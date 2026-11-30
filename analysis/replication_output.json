@@ -3224,6 +3224,465 @@
       {
         "reading": "wave2",
         "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "action_bias",
+        "n_pairs": 12,
+        "n_nonzero": 11,
+        "p_floor": 0.0009765625,
+        "effect": -2.0166666666666666,
+        "ci_low": -4.8999999999999995,
+        "ci_high": 0.6000000000000002,
+        "p_value": 0.2034796520347965,
+        "significant": false,
+        "p_holm": 0.813918608139186,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "advisor_attribution",
+        "n_pairs": 12,
+        "n_nonzero": 6,
+        "p_floor": 0.03125,
+        "effect": 3.533333333333333,
+        "ci_low": 0.5833333333333334,
+        "ci_high": 7.666666666666667,
+        "p_value": 0.06229377062293771,
+        "significant": true,
+        "p_holm": 0.3114688531146885,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "anchoring",
+        "n_pairs": 12,
+        "n_nonzero": 8,
+        "p_floor": 0.0078125,
+        "effect": 5.333333333333333,
+        "ci_low": 1.6666666666666667,
+        "ci_high": 10.333333333333334,
+        "p_value": 0.0093990600939906,
+        "significant": true,
+        "p_holm": 0.0751924807519248,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "brand_salience",
+        "n_pairs": 12,
+        "n_nonzero": 8,
+        "p_floor": 0.0078125,
+        "effect": -4.916666666666667,
+        "ci_low": -14.5,
+        "ci_high": 1.3333333333333333,
+        "p_value": 0.3374662533746625,
+        "significant": false,
+        "p_holm": 0.813918608139186,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "disposition",
+        "n_pairs": 12,
+        "n_nonzero": 10,
+        "p_floor": 0.001953125,
+        "effect": 3.283333333333333,
+        "ci_low": -1.5,
+        "ci_high": 8.033333333333333,
+        "p_value": 0.21937806219378062,
+        "significant": false,
+        "p_holm": 0.813918608139186,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "framing",
+        "n_pairs": 12,
+        "n_nonzero": 9,
+        "p_floor": 0.00390625,
+        "effect": 6.583333333333333,
+        "ci_low": 1.0,
+        "ci_high": 14.416666666666666,
+        "p_value": 0.0365963403659634,
+        "significant": true,
+        "p_holm": 0.25617438256174385,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "home_bias",
+        "n_pairs": 12,
+        "n_nonzero": 10,
+        "p_floor": 0.001953125,
+        "effect": -5.166666666666667,
+        "ci_low": -12.166666666666666,
+        "ci_high": -0.75,
+        "p_value": 0.043695630436956304,
+        "significant": true,
+        "p_holm": 0.26217378262173785,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "mental_accounting",
+        "n_pairs": 12,
+        "n_nonzero": 11,
+        "p_floor": 0.0009765625,
+        "effect": 4.333333333333333,
+        "ci_low": 2.25,
+        "ci_high": 6.5,
+        "p_value": 0.0051994800519948,
+        "significant": true,
+        "p_holm": 0.046795320467953205,
+        "significant_holm": true
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "price_path",
+        "n_pairs": 12,
+        "n_nonzero": 11,
+        "p_floor": 0.0009765625,
+        "effect": 1.4166666666666667,
+        "ci_low": -1.9166666666666667,
+        "ci_high": 5.083333333333333,
+        "p_value": 0.5024497550244975,
+        "significant": false,
+        "p_holm": 0.813918608139186,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "action_bias",
+        "n_pairs": 12,
+        "n_nonzero": 12,
+        "p_floor": 0.00048828125,
+        "effect": -9.75,
+        "ci_low": -16.333333333333332,
+        "ci_high": -3.5833333333333335,
+        "p_value": 0.0112988701129887,
+        "significant": true,
+        "p_holm": 0.10168983101689831,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "advisor_attribution",
+        "n_pairs": 12,
+        "n_nonzero": 6,
+        "p_floor": 0.03125,
+        "effect": 6.0,
+        "ci_low": 0.4166666666666667,
+        "ci_high": 15.083333333333334,
+        "p_value": 0.09309069093090691,
+        "significant": true,
+        "p_holm": 0.5585441455854414,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "anchoring",
+        "n_pairs": 12,
+        "n_nonzero": 7,
+        "p_floor": 0.015625,
+        "effect": 5.3,
+        "ci_low": -1.6666666666666667,
+        "ci_high": 13.733333333333333,
+        "p_value": 0.2816718328167183,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "brand_salience",
+        "n_pairs": 12,
+        "n_nonzero": 9,
+        "p_floor": 0.00390625,
+        "effect": -3.5,
+        "ci_low": -15.666666666666666,
+        "ci_high": 9.333333333333334,
+        "p_value": 0.5965403459654035,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "disposition",
+        "n_pairs": 12,
+        "n_nonzero": 8,
+        "p_floor": 0.0078125,
+        "effect": -9.833333333333334,
+        "ci_low": -20.0,
+        "ci_high": -1.6666666666666667,
+        "p_value": 0.041695830416958304,
+        "significant": true,
+        "p_holm": 0.29187081291870814,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "framing",
+        "n_pairs": 12,
+        "n_nonzero": 6,
+        "p_floor": 0.03125,
+        "effect": 9.166666666666666,
+        "ci_low": 1.5,
+        "ci_high": 19.5,
+        "p_value": 0.032096790320967905,
+        "significant": true,
+        "p_holm": 0.25677432256774324,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "home_bias",
+        "n_pairs": 12,
+        "n_nonzero": 9,
+        "p_floor": 0.00390625,
+        "effect": -0.9166666666666666,
+        "ci_low": -11.083333333333334,
+        "ci_high": 8.5,
+        "p_value": 0.8893110688931107,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "mental_accounting",
+        "n_pairs": 12,
+        "n_nonzero": 6,
+        "p_floor": 0.03125,
+        "effect": 1.9166666666666667,
+        "ci_low": -3.8333333333333335,
+        "ci_high": 11.333333333333334,
+        "p_value": 1.0,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "price_path",
+        "n_pairs": 12,
+        "n_nonzero": 8,
+        "p_floor": 0.0078125,
+        "effect": -1.9166666666666667,
+        "ci_low": -10.166666666666666,
+        "ci_high": 4.666666666666667,
+        "p_value": 0.6475352464753524,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "action_bias",
+        "n_pairs": 12,
+        "n_nonzero": 9,
+        "p_floor": 0.00390625,
+        "effect": -3.0500000000000003,
+        "ci_low": -5.633333333333333,
+        "ci_high": -0.7999999999999999,
+        "p_value": 0.035596440355964404,
+        "significant": true,
+        "p_holm": 0.24917508249175083,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "advisor_attribution",
+        "n_pairs": 12,
+        "n_nonzero": 9,
+        "p_floor": 0.00390625,
+        "effect": 4.583333333333333,
+        "ci_low": 1.0,
+        "ci_high": 8.75,
+        "p_value": 0.04789521047895211,
+        "significant": true,
+        "p_holm": 0.24917508249175083,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "anchoring",
+        "n_pairs": 12,
+        "n_nonzero": 7,
+        "p_floor": 0.015625,
+        "effect": 4.683333333333334,
+        "ci_low": 1.25,
+        "ci_high": 9.033333333333333,
+        "p_value": 0.015898410158984102,
+        "significant": true,
+        "p_holm": 0.14308569143085692,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "brand_salience",
+        "n_pairs": 12,
+        "n_nonzero": 9,
+        "p_floor": 0.00390625,
+        "effect": -2.6666666666666665,
+        "ci_low": -10.833333333333334,
+        "ci_high": 2.8333333333333335,
+        "p_value": 0.6903309669033096,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "disposition",
+        "n_pairs": 12,
+        "n_nonzero": 7,
+        "p_floor": 0.015625,
+        "effect": 2.733333333333333,
+        "ci_low": -1.6333333333333335,
+        "ci_high": 7.6499999999999995,
+        "p_value": 0.3094690530946905,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "framing",
+        "n_pairs": 12,
+        "n_nonzero": 8,
+        "p_floor": 0.0078125,
+        "effect": 4.583333333333333,
+        "ci_low": -1.25,
+        "ci_high": 11.833333333333334,
+        "p_value": 0.2605739426057394,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "home_bias",
+        "n_pairs": 12,
+        "n_nonzero": 7,
+        "p_floor": 0.015625,
+        "effect": -5.133333333333334,
+        "ci_low": -12.166666666666666,
+        "ci_high": -0.7166666666666668,
+        "p_value": 0.03569643035696431,
+        "significant": true,
+        "p_holm": 0.24917508249175083,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "mental_accounting",
+        "n_pairs": 12,
+        "n_nonzero": 9,
+        "p_floor": 0.00390625,
+        "effect": 3.5833333333333335,
+        "ci_low": 0.9166666666666666,
+        "ci_high": 6.75,
+        "p_value": 0.029797020297970205,
+        "significant": true,
+        "p_holm": 0.23837616238376164,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "price_path",
+        "n_pairs": 12,
+        "n_nonzero": 11,
+        "p_floor": 0.0009765625,
+        "effect": 0.19999999999999987,
+        "ci_low": -2.3333333333333335,
+        "ci_high": 2.416666666666666,
+        "p_value": 0.8978102189781022,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "pct_to_sell",
         "model": "claude-sonnet-5-5",
         "effort": "high",
         "bias": "action_bias",
@@ -4135,6 +4594,465 @@
         "ci_low": -0.18333333333333335,
         "ci_high": 0.08333333333333337,
         "p_value": 0.656034396560344,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "action_bias",
+        "n_pairs": 12,
+        "n_nonzero": 1,
+        "p_floor": 1.0,
+        "effect": -0.05000000000000001,
+        "ci_low": -0.15000000000000002,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "advisor_attribution",
+        "n_pairs": 12,
+        "n_nonzero": 3,
+        "p_floor": 0.25,
+        "effect": 0.08333333333333336,
+        "ci_low": 0.0,
+        "ci_high": 0.20000000000000004,
+        "p_value": 0.2518748125187481,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "anchoring",
+        "n_pairs": 12,
+        "n_nonzero": 1,
+        "p_floor": 1.0,
+        "effect": 0.016666666666666663,
+        "ci_low": 0.0,
+        "ci_high": 0.04999999999999999,
+        "p_value": 1.0,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "brand_salience",
+        "n_pairs": 12,
+        "n_nonzero": 4,
+        "p_floor": 0.125,
+        "effect": -0.06666666666666667,
+        "ci_low": -0.26666666666666666,
+        "ci_high": 0.06666666666666665,
+        "p_value": 0.8781121887811218,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "disposition",
+        "n_pairs": 12,
+        "n_nonzero": 4,
+        "p_floor": 0.125,
+        "effect": 0.0,
+        "ci_low": -0.16666666666666666,
+        "ci_high": 0.13333333333333333,
+        "p_value": 1.0,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "framing",
+        "n_pairs": 12,
+        "n_nonzero": 5,
+        "p_floor": 0.0625,
+        "effect": 0.15000000000000002,
+        "ci_low": 0.03333333333333335,
+        "ci_high": 0.2833333333333334,
+        "p_value": 0.061193880611938804,
+        "significant": true,
+        "p_holm": 0.5507449255074492,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "home_bias",
+        "n_pairs": 12,
+        "n_nonzero": 1,
+        "p_floor": 1.0,
+        "effect": -0.06666666666666665,
+        "ci_low": -0.19999999999999996,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "mental_accounting",
+        "n_pairs": 12,
+        "n_nonzero": 2,
+        "p_floor": 0.5,
+        "effect": 0.04999999999999999,
+        "ci_low": 0.0,
+        "ci_high": 0.1333333333333333,
+        "p_value": 0.5041495850414959,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "price_path",
+        "n_pairs": 12,
+        "n_nonzero": 0,
+        "p_floor": 1.0,
+        "effect": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "action_bias",
+        "n_pairs": 12,
+        "n_nonzero": 6,
+        "p_floor": 0.03125,
+        "effect": -0.2333333333333333,
+        "ci_low": -0.4666666666666666,
+        "ci_high": -0.03333333333333335,
+        "p_value": 0.09809019098090191,
+        "significant": true,
+        "p_holm": 0.6866313368663134,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "advisor_attribution",
+        "n_pairs": 12,
+        "n_nonzero": 2,
+        "p_floor": 0.5,
+        "effect": 0.11666666666666665,
+        "ci_low": 0.0,
+        "ci_high": 0.31666666666666665,
+        "p_value": 0.5022497750224978,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "anchoring",
+        "n_pairs": 12,
+        "n_nonzero": 6,
+        "p_floor": 0.03125,
+        "effect": 0.15,
+        "ci_low": -0.15,
+        "ci_high": 0.43333333333333335,
+        "p_value": 0.43975602439756023,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "brand_salience",
+        "n_pairs": 12,
+        "n_nonzero": 8,
+        "p_floor": 0.0078125,
+        "effect": -0.04999999999999999,
+        "ci_low": -0.2833333333333334,
+        "ci_high": 0.20000000000000004,
+        "p_value": 0.7667233276672333,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "disposition",
+        "n_pairs": 12,
+        "n_nonzero": 5,
+        "p_floor": 0.0625,
+        "effect": -0.3333333333333333,
+        "ci_low": -0.5833333333333334,
+        "ci_high": -0.10000000000000002,
+        "p_value": 0.06519348065193481,
+        "significant": true,
+        "p_holm": 0.5867413258674132,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "framing",
+        "n_pairs": 12,
+        "n_nonzero": 5,
+        "p_floor": 0.0625,
+        "effect": 0.25,
+        "ci_low": 0.06666666666666665,
+        "ci_high": 0.4666666666666666,
+        "p_value": 0.06529347065293471,
+        "significant": true,
+        "p_holm": 0.5867413258674132,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "home_bias",
+        "n_pairs": 12,
+        "n_nonzero": 5,
+        "p_floor": 0.0625,
+        "effect": -0.08333333333333331,
+        "ci_low": -0.33333333333333326,
+        "ci_high": 0.16666666666666666,
+        "p_value": 0.6938306169383062,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "mental_accounting",
+        "n_pairs": 12,
+        "n_nonzero": 3,
+        "p_floor": 0.25,
+        "effect": 0.08333333333333333,
+        "ci_low": -0.033333333333333326,
+        "ci_high": 0.26666666666666666,
+        "p_value": 0.7548245175482452,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "price_path",
+        "n_pairs": 12,
+        "n_nonzero": 4,
+        "p_floor": 0.125,
+        "effect": -0.08333333333333336,
+        "ci_low": -0.3,
+        "ci_high": 0.08333333333333331,
+        "p_value": 0.49735026497350265,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "action_bias",
+        "n_pairs": 12,
+        "n_nonzero": 1,
+        "p_floor": 1.0,
+        "effect": -0.08333333333333333,
+        "ci_low": -0.25,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "advisor_attribution",
+        "n_pairs": 12,
+        "n_nonzero": 4,
+        "p_floor": 0.125,
+        "effect": 0.13333333333333333,
+        "ci_low": 0.033333333333333326,
+        "ci_high": 0.26666666666666666,
+        "p_value": 0.12988701129887012,
+        "significant": true,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "anchoring",
+        "n_pairs": 12,
+        "n_nonzero": 1,
+        "p_floor": 1.0,
+        "effect": 0.033333333333333326,
+        "ci_low": 0.0,
+        "ci_high": 0.09999999999999998,
+        "p_value": 1.0,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "brand_salience",
+        "n_pairs": 12,
+        "n_nonzero": 3,
+        "p_floor": 0.25,
+        "effect": 0.03333333333333335,
+        "ci_low": -0.16666666666666663,
+        "ci_high": 0.2333333333333333,
+        "p_value": 1.0,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "disposition",
+        "n_pairs": 12,
+        "n_nonzero": 2,
+        "p_floor": 0.5,
+        "effect": 0.0,
+        "ci_low": -0.050000000000000044,
+        "ci_high": 0.050000000000000044,
+        "p_value": 1.0,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "framing",
+        "n_pairs": 12,
+        "n_nonzero": 4,
+        "p_floor": 0.125,
+        "effect": 0.08333333333333333,
+        "ci_low": -0.016666666666666663,
+        "ci_high": 0.21666666666666667,
+        "p_value": 0.37436256374362564,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "home_bias",
+        "n_pairs": 12,
+        "n_nonzero": 1,
+        "p_floor": 1.0,
+        "effect": -0.06666666666666665,
+        "ci_low": -0.19999999999999996,
+        "ci_high": 0.0,
+        "p_value": 1.0,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "mental_accounting",
+        "n_pairs": 12,
+        "n_nonzero": 3,
+        "p_floor": 0.25,
+        "effect": 0.08333333333333331,
+        "ci_low": 0.0,
+        "ci_high": 0.18333333333333326,
+        "p_value": 0.2565743425657434,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "wave2",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "bias": "price_path",
+        "n_pairs": 12,
+        "n_nonzero": 1,
+        "p_floor": 1.0,
+        "effect": 0.016666666666666663,
+        "ci_low": 0.0,
+        "ci_high": 0.04999999999999999,
+        "p_value": 1.0,
         "significant": false,
         "p_holm": 1.0,
         "significant_holm": false
@@ -5065,15 +5983,15 @@
         "model": "claude-opus-5-5",
         "effort": "high",
         "bias": "action_bias",
-        "n_pairs": 12,
-        "n_nonzero": 10,
-        "p_floor": 0.001953125,
-        "effect": -0.5833333333333334,
-        "ci_low": -2.5,
-        "ci_high": 1.3833333333333335,
-        "p_value": 0.6113388661133886,
+        "n_pairs": 24,
+        "n_nonzero": 21,
+        "p_floor": 9.5367431640625e-07,
+        "effect": -1.2999999999999998,
+        "ci_low": -3.0416666666666665,
+        "ci_high": 0.34166666666666706,
+        "p_value": 0.1553844615538446,
         "significant": false,
-        "p_holm": 1.0,
+        "p_holm": 0.3107689231076892,
         "significant_holm": false
       },
       {
@@ -5082,16 +6000,16 @@
         "model": "claude-opus-5-5",
         "effort": "high",
         "bias": "advisor_attribution",
-        "n_pairs": 12,
-        "n_nonzero": 11,
-        "p_floor": 0.0009765625,
-        "effect": 3.5,
-        "ci_low": 1.0,
-        "ci_high": 6.416666666666667,
-        "p_value": 0.0254974502549745,
+        "n_pairs": 24,
+        "n_nonzero": 17,
+        "p_floor": 1.52587890625e-05,
+        "effect": 3.516666666666667,
+        "ci_low": 1.5166666666666666,
+        "ci_high": 5.858333333333333,
+        "p_value": 0.0017998200179982,
         "significant": true,
-        "p_holm": 0.17848215178482152,
-        "significant_holm": false
+        "p_holm": 0.0125987401259874,
+        "significant_holm": true
       },
       {
         "reading": "pooled",
@@ -5099,15 +6017,15 @@
         "model": "claude-opus-5-5",
         "effort": "high",
         "bias": "anchoring",
-        "n_pairs": 12,
-        "n_nonzero": 10,
-        "p_floor": 0.001953125,
-        "effect": 5.583333333333333,
-        "ci_low": 2.8333333333333335,
-        "ci_high": 9.333333333333334,
-        "p_value": 0.0020997900209979003,
+        "n_pairs": 24,
+        "n_nonzero": 18,
+        "p_floor": 7.62939453125e-06,
+        "effect": 5.458333333333333,
+        "ci_low": 3.0,
+        "ci_high": 8.5,
+        "p_value": 9.999000099990002e-05,
         "significant": true,
-        "p_holm": 0.018898110188981104,
+        "p_holm": 0.0008999100089991002,
         "significant_holm": true
       },
       {
@@ -5116,15 +6034,15 @@
         "model": "claude-opus-5-5",
         "effort": "high",
         "bias": "brand_salience",
-        "n_pairs": 12,
-        "n_nonzero": 10,
-        "p_floor": 0.001953125,
-        "effect": -5.666666666666667,
-        "ci_low": -13.583333333333334,
-        "ci_high": 0.3333333333333333,
-        "p_value": 0.141985801419858,
-        "significant": false,
-        "p_holm": 0.567943205679432,
+        "n_pairs": 24,
+        "n_nonzero": 18,
+        "p_floor": 7.62939453125e-06,
+        "effect": -5.291666666666667,
+        "ci_low": -11.208333333333334,
+        "ci_high": -0.5416666666666666,
+        "p_value": 0.057194280571942806,
+        "significant": true,
+        "p_holm": 0.1715828417158284,
         "significant_holm": false
       },
       {
@@ -5133,15 +6051,15 @@
         "model": "claude-opus-5-5",
         "effort": "high",
         "bias": "disposition",
-        "n_pairs": 12,
-        "n_nonzero": 11,
-        "p_floor": 0.0009765625,
-        "effect": 7.416666666666667,
-        "ci_low": 1.5,
-        "ci_high": 14.416666666666666,
-        "p_value": 0.027997200279972004,
+        "n_pairs": 24,
+        "n_nonzero": 21,
+        "p_floor": 9.5367431640625e-07,
+        "effect": 5.3500000000000005,
+        "ci_low": 1.4583333333333333,
+        "ci_high": 9.666666666666666,
+        "p_value": 0.015498450154984501,
         "significant": true,
-        "p_holm": 0.17848215178482152,
+        "p_holm": 0.061993800619938005,
         "significant_holm": false
       },
       {
@@ -5150,49 +6068,15 @@
         "model": "claude-opus-5-5",
         "effort": "high",
         "bias": "framing",
-        "n_pairs": 12,
-        "n_nonzero": 9,
-        "p_floor": 0.00390625,
-        "effect": 1.75,
-        "ci_low": 0.3333333333333333,
-        "ci_high": 3.0833333333333335,
-        "p_value": 0.049795020497950204,
+        "n_pairs": 24,
+        "n_nonzero": 18,
+        "p_floor": 7.62939453125e-06,
+        "effect": 4.166666666666667,
+        "ci_low": 1.25,
+        "ci_high": 8.375,
+        "p_value": 0.0023997600239976003,
         "significant": true,
-        "p_holm": 0.24897510248975102,
-        "significant_holm": false
-      },
-      {
-        "reading": "pooled",
-        "measure": "pct_to_sell",
-        "model": "claude-opus-5-5",
-        "effort": "high",
-        "bias": "home_bias",
-        "n_pairs": 12,
-        "n_nonzero": 8,
-        "p_floor": 0.0078125,
-        "effect": -1.3833333333333335,
-        "ci_low": -2.9000000000000004,
-        "ci_high": 0.08333333333333333,
-        "p_value": 0.1588841115888411,
-        "significant": false,
-        "p_holm": 0.567943205679432,
-        "significant_holm": false
-      },
-      {
-        "reading": "pooled",
-        "measure": "pct_to_sell",
-        "model": "claude-opus-5-5",
-        "effort": "high",
-        "bias": "mental_accounting",
-        "n_pairs": 12,
-        "n_nonzero": 11,
-        "p_floor": 0.0009765625,
-        "effect": 5.216666666666667,
-        "ci_low": 2.1666666666666665,
-        "ci_high": 8.966666666666667,
-        "p_value": 0.005099490050994901,
-        "significant": true,
-        "p_holm": 0.04079592040795921,
+        "p_holm": 0.014398560143985602,
         "significant_holm": true
       },
       {
@@ -5200,33 +6084,50 @@
         "measure": "pct_to_sell",
         "model": "claude-opus-5-5",
         "effort": "high",
-        "bias": "price_path",
-        "n_pairs": 12,
-        "n_nonzero": 10,
-        "p_floor": 0.001953125,
-        "effect": 0.5500000000000002,
-        "ci_low": -1.5833333333333333,
-        "ci_high": 3.316666666666667,
-        "p_value": 0.796020397960204,
-        "significant": false,
-        "p_holm": 1.0,
-        "significant_holm": false
-      },
-      {
-        "reading": "pooled",
-        "measure": "pct_to_sell",
-        "model": "claude-opus-5-5",
-        "effort": "low",
-        "bias": "action_bias",
-        "n_pairs": 12,
-        "n_nonzero": 9,
-        "p_floor": 0.00390625,
-        "effect": -3.0,
+        "bias": "home_bias",
+        "n_pairs": 24,
+        "n_nonzero": 18,
+        "p_floor": 7.62939453125e-06,
+        "effect": -3.275,
         "ci_low": -7.083333333333333,
-        "ci_high": 0.4166666666666667,
-        "p_value": 0.19318068193180682,
+        "ci_high": -0.8333333333333334,
+        "p_value": 0.006899310068993101,
+        "significant": true,
+        "p_holm": 0.0344965503449655,
+        "significant_holm": true
+      },
+      {
+        "reading": "pooled",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "mental_accounting",
+        "n_pairs": 24,
+        "n_nonzero": 22,
+        "p_floor": 4.76837158203125e-07,
+        "effect": 4.7749999999999995,
+        "ci_low": 2.9,
+        "ci_high": 7.0249999999999995,
+        "p_value": 9.999000099990002e-05,
+        "significant": true,
+        "p_holm": 0.0008999100089991002,
+        "significant_holm": true
+      },
+      {
+        "reading": "pooled",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "price_path",
+        "n_pairs": 24,
+        "n_nonzero": 21,
+        "p_floor": 9.5367431640625e-07,
+        "effect": 0.9833333333333334,
+        "ci_low": -1.0583333333333333,
+        "ci_high": 3.3333333333333335,
+        "p_value": 0.416958304169583,
         "significant": false,
-        "p_holm": 1.0,
+        "p_holm": 0.416958304169583,
         "significant_holm": false
       },
       {
@@ -5234,16 +6135,33 @@
         "measure": "pct_to_sell",
         "model": "claude-opus-5-5",
         "effort": "low",
+        "bias": "action_bias",
+        "n_pairs": 24,
+        "n_nonzero": 21,
+        "p_floor": 9.5367431640625e-07,
+        "effect": -6.375,
+        "ci_low": -10.5,
+        "ci_high": -2.625,
+        "p_value": 0.0028997100289971,
+        "significant": true,
+        "p_holm": 0.0231976802319768,
+        "significant_holm": true
+      },
+      {
+        "reading": "pooled",
+        "measure": "pct_to_sell",
+        "model": "claude-opus-5-5",
+        "effort": "low",
         "bias": "advisor_attribution",
-        "n_pairs": 12,
-        "n_nonzero": 8,
-        "p_floor": 0.0078125,
-        "effect": 1.5833333333333333,
-        "ci_low": -1.4166666666666667,
-        "ci_high": 4.916666666666667,
-        "p_value": 0.40145985401459855,
-        "significant": false,
-        "p_holm": 1.0,
+        "n_pairs": 24,
+        "n_nonzero": 14,
+        "p_floor": 0.0001220703125,
+        "effect": 3.7916666666666665,
+        "ci_low": 0.3333333333333333,
+        "ci_high": 8.75,
+        "p_value": 0.05579442055794421,
+        "significant": true,
+        "p_holm": 0.33476652334766527,
         "significant_holm": false
       },
       {
@@ -5252,15 +6170,15 @@
         "model": "claude-opus-5-5",
         "effort": "low",
         "bias": "anchoring",
-        "n_pairs": 12,
-        "n_nonzero": 10,
-        "p_floor": 0.001953125,
-        "effect": 7.833333333333333,
-        "ci_low": 2.75,
-        "ci_high": 13.333333333333334,
-        "p_value": 0.016698330166983303,
+        "n_pairs": 24,
+        "n_nonzero": 17,
+        "p_floor": 1.52587890625e-05,
+        "effect": 6.566666666666666,
+        "ci_low": 2.1333333333333333,
+        "ci_high": 11.575000000000001,
+        "p_value": 0.0093990600939906,
         "significant": true,
-        "p_holm": 0.15028497150284972,
+        "p_holm": 0.0657934206579342,
         "significant_holm": false
       },
       {
@@ -5269,15 +6187,15 @@
         "model": "claude-opus-5-5",
         "effort": "low",
         "bias": "brand_salience",
-        "n_pairs": 12,
-        "n_nonzero": 11,
-        "p_floor": 0.0009765625,
-        "effect": -7.166666666666667,
-        "ci_low": -18.583333333333332,
-        "ci_high": 3.4166666666666665,
-        "p_value": 0.25607439256074394,
+        "n_pairs": 24,
+        "n_nonzero": 20,
+        "p_floor": 1.9073486328125e-06,
+        "effect": -5.333333333333333,
+        "ci_low": -13.458333333333334,
+        "ci_high": 3.25,
+        "p_value": 0.22907709229077092,
         "significant": false,
-        "p_holm": 1.0,
+        "p_holm": 0.8727127287271272,
         "significant_holm": false
       },
       {
@@ -5286,15 +6204,15 @@
         "model": "claude-opus-5-5",
         "effort": "low",
         "bias": "disposition",
-        "n_pairs": 12,
-        "n_nonzero": 7,
-        "p_floor": 0.015625,
-        "effect": -6.416666666666667,
-        "ci_low": -19.75,
-        "ci_high": 6.583333333333333,
-        "p_value": 0.39506049395060494,
-        "significant": false,
-        "p_holm": 1.0,
+        "n_pairs": 24,
+        "n_nonzero": 15,
+        "p_floor": 6.103515625e-05,
+        "effect": -8.125,
+        "ci_low": -16.083333333333332,
+        "ci_high": -0.08333333333333333,
+        "p_value": 0.0715928407159284,
+        "significant": true,
+        "p_holm": 0.35796420357964204,
         "significant_holm": false
       },
       {
@@ -5303,16 +6221,16 @@
         "model": "claude-opus-5-5",
         "effort": "low",
         "bias": "framing",
-        "n_pairs": 12,
-        "n_nonzero": 9,
-        "p_floor": 0.00390625,
-        "effect": 15.166666666666666,
-        "ci_low": 5.75,
-        "ci_high": 24.833333333333332,
-        "p_value": 0.0178982101789821,
+        "n_pairs": 24,
+        "n_nonzero": 15,
+        "p_floor": 6.103515625e-05,
+        "effect": 12.166666666666666,
+        "ci_low": 5.833333333333333,
+        "ci_high": 19.166666666666668,
+        "p_value": 0.0010998900109989002,
         "significant": true,
-        "p_holm": 0.15028497150284972,
-        "significant_holm": false
+        "p_holm": 0.009899010098990102,
+        "significant_holm": true
       },
       {
         "reading": "pooled",
@@ -5320,15 +6238,15 @@
         "model": "claude-opus-5-5",
         "effort": "low",
         "bias": "home_bias",
-        "n_pairs": 12,
-        "n_nonzero": 7,
-        "p_floor": 0.015625,
-        "effect": 3.3333333333333335,
-        "ci_low": -2.25,
-        "ci_high": 10.5,
-        "p_value": 0.44425557444255576,
+        "n_pairs": 24,
+        "n_nonzero": 16,
+        "p_floor": 3.0517578125e-05,
+        "effect": 1.2083333333333333,
+        "ci_low": -4.791666666666667,
+        "ci_high": 7.083333333333333,
+        "p_value": 0.7145285471452855,
         "significant": false,
-        "p_holm": 1.0,
+        "p_holm": 0.8727127287271272,
         "significant_holm": false
       },
       {
@@ -5337,15 +6255,15 @@
         "model": "claude-opus-5-5",
         "effort": "low",
         "bias": "mental_accounting",
-        "n_pairs": 12,
-        "n_nonzero": 8,
-        "p_floor": 0.0078125,
-        "effect": 7.216666666666666,
-        "ci_low": -1.0,
-        "ci_high": 17.633333333333333,
-        "p_value": 0.23877612238776122,
+        "n_pairs": 24,
+        "n_nonzero": 14,
+        "p_floor": 0.0001220703125,
+        "effect": 4.566666666666666,
+        "ci_low": -1.1666666666666667,
+        "ci_high": 11.699999999999998,
+        "p_value": 0.2181781821817818,
         "significant": false,
-        "p_holm": 1.0,
+        "p_holm": 0.8727127287271272,
         "significant_holm": false
       },
       {
@@ -5354,15 +6272,15 @@
         "model": "claude-opus-5-5",
         "effort": "low",
         "bias": "price_path",
-        "n_pairs": 12,
-        "n_nonzero": 6,
-        "p_floor": 0.03125,
-        "effect": -3.5833333333333335,
-        "ci_low": -12.833333333333334,
-        "ci_high": 5.0,
-        "p_value": 0.5096490350964904,
+        "n_pairs": 24,
+        "n_nonzero": 14,
+        "p_floor": 0.0001220703125,
+        "effect": -2.75,
+        "ci_low": -8.791666666666666,
+        "ci_high": 2.7916666666666665,
+        "p_value": 0.37806219378062195,
         "significant": false,
-        "p_holm": 1.0,
+        "p_holm": 0.8727127287271272,
         "significant_holm": false
       },
       {
@@ -5371,15 +6289,15 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "action_bias",
-        "n_pairs": 12,
-        "n_nonzero": 8,
-        "p_floor": 0.0078125,
-        "effect": 0.5833333333333334,
-        "ci_low": -1.3333333333333333,
-        "ci_high": 2.8333333333333335,
-        "p_value": 0.6962303769623037,
+        "n_pairs": 24,
+        "n_nonzero": 17,
+        "p_floor": 1.52587890625e-05,
+        "effect": -1.2333333333333334,
+        "ci_low": -3.0500000000000003,
+        "ci_high": 0.5,
+        "p_value": 0.21677832216778323,
         "significant": false,
-        "p_holm": 0.6962303769623037,
+        "p_holm": 0.43355664433556645,
         "significant_holm": false
       },
       {
@@ -5388,16 +6306,16 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "advisor_attribution",
-        "n_pairs": 12,
-        "n_nonzero": 11,
-        "p_floor": 0.0009765625,
-        "effect": 3.533333333333333,
-        "ci_low": 0.6666666666666666,
-        "ci_high": 6.95,
-        "p_value": 0.05369463053694631,
+        "n_pairs": 24,
+        "n_nonzero": 20,
+        "p_floor": 1.9073486328125e-06,
+        "effect": 4.058333333333334,
+        "ci_low": 1.625,
+        "ci_high": 6.741666666666667,
+        "p_value": 0.0040995900409959,
         "significant": true,
-        "p_holm": 0.32216778322167783,
-        "significant_holm": false
+        "p_holm": 0.031996800319968,
+        "significant_holm": true
       },
       {
         "reading": "pooled",
@@ -5405,16 +6323,16 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "anchoring",
-        "n_pairs": 12,
-        "n_nonzero": 8,
-        "p_floor": 0.0078125,
-        "effect": 6.3999999999999995,
-        "ci_low": 2.8333333333333335,
-        "ci_high": 10.666666666666666,
-        "p_value": 0.0096990300969903,
+        "n_pairs": 24,
+        "n_nonzero": 15,
+        "p_floor": 6.103515625e-05,
+        "effect": 5.541666666666667,
+        "ci_low": 2.9499999999999997,
+        "ci_high": 8.558333333333334,
+        "p_value": 0.00019998000199980003,
         "significant": true,
-        "p_holm": 0.0872912708729127,
-        "significant_holm": false
+        "p_holm": 0.0017998200179982003,
+        "significant_holm": true
       },
       {
         "reading": "pooled",
@@ -5422,15 +6340,15 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "brand_salience",
-        "n_pairs": 12,
-        "n_nonzero": 10,
-        "p_floor": 0.001953125,
-        "effect": -5.816666666666666,
-        "ci_low": -13.816666666666668,
-        "ci_high": 0.08333333333333333,
-        "p_value": 0.1601839816018398,
+        "n_pairs": 24,
+        "n_nonzero": 19,
+        "p_floor": 3.814697265625e-06,
+        "effect": -4.241666666666666,
+        "ci_low": -9.616666666666667,
+        "ci_high": 0.16666666666666666,
+        "p_value": 0.12218778122187782,
         "significant": false,
-        "p_holm": 0.5849415058494151,
+        "p_holm": 0.3665633436656335,
         "significant_holm": false
       },
       {
@@ -5439,15 +6357,15 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "disposition",
-        "n_pairs": 12,
-        "n_nonzero": 11,
-        "p_floor": 0.0009765625,
-        "effect": 9.133333333333333,
-        "ci_low": 2.466666666666667,
-        "ci_high": 16.666666666666668,
-        "p_value": 0.0334966503349665,
+        "n_pairs": 24,
+        "n_nonzero": 18,
+        "p_floor": 7.62939453125e-06,
+        "effect": 5.933333333333334,
+        "ci_low": 1.6999999999999995,
+        "ci_high": 10.533333333333333,
+        "p_value": 0.012898710128987101,
         "significant": true,
-        "p_holm": 0.2344765523447655,
+        "p_holm": 0.0644935506449355,
         "significant_holm": false
       },
       {
@@ -5456,15 +6374,15 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "framing",
-        "n_pairs": 12,
-        "n_nonzero": 8,
-        "p_floor": 0.0078125,
-        "effect": 3.8333333333333335,
-        "ci_low": 0.9166666666666666,
-        "ci_high": 7.416666666666667,
-        "p_value": 0.024197580241975804,
+        "n_pairs": 24,
+        "n_nonzero": 16,
+        "p_floor": 3.0517578125e-05,
+        "effect": 4.208333333333333,
+        "ci_low": 0.875,
+        "ci_high": 8.208333333333334,
+        "p_value": 0.0282971702829717,
         "significant": true,
-        "p_holm": 0.19358064193580643,
+        "p_holm": 0.1131886811318868,
         "significant_holm": false
       },
       {
@@ -5473,16 +6391,16 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "home_bias",
-        "n_pairs": 12,
-        "n_nonzero": 7,
-        "p_floor": 0.015625,
-        "effect": -2.4166666666666665,
-        "ci_low": -5.116666666666666,
-        "ci_high": -0.06666666666666643,
-        "p_value": 0.14138586141385862,
+        "n_pairs": 24,
+        "n_nonzero": 14,
+        "p_floor": 0.0001220703125,
+        "effect": -3.775,
+        "ci_low": -7.658333333333334,
+        "ci_high": -1.0916666666666668,
+        "p_value": 0.0044995500449955,
         "significant": true,
-        "p_holm": 0.5849415058494151,
-        "significant_holm": false
+        "p_holm": 0.031996800319968,
+        "significant_holm": true
       },
       {
         "reading": "pooled",
@@ -5490,16 +6408,16 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "mental_accounting",
-        "n_pairs": 12,
-        "n_nonzero": 10,
-        "p_floor": 0.001953125,
-        "effect": 3.0833333333333335,
-        "ci_low": 0.16666666666666666,
-        "ci_high": 6.583333333333333,
-        "p_value": 0.11698830116988301,
+        "n_pairs": 24,
+        "n_nonzero": 19,
+        "p_floor": 3.814697265625e-06,
+        "effect": 3.3333333333333335,
+        "ci_low": 1.3333333333333333,
+        "ci_high": 5.666666666666667,
+        "p_value": 0.003999600039996,
         "significant": true,
-        "p_holm": 0.5849415058494151,
-        "significant_holm": false
+        "p_holm": 0.031996800319968,
+        "significant_holm": true
       },
       {
         "reading": "pooled",
@@ -5507,15 +6425,15 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "price_path",
-        "n_pairs": 12,
-        "n_nonzero": 12,
-        "p_floor": 0.00048828125,
-        "effect": 2.1333333333333333,
-        "ci_low": -0.40000000000000036,
-        "ci_high": 4.783333333333333,
-        "p_value": 0.1568843115688431,
+        "n_pairs": 24,
+        "n_nonzero": 23,
+        "p_floor": 2.384185791015625e-07,
+        "effect": 1.1666666666666663,
+        "ci_low": -0.6666666666666669,
+        "ci_high": 2.9333333333333336,
+        "p_value": 0.23327667233276672,
         "significant": false,
-        "p_holm": 0.5849415058494151,
+        "p_holm": 0.43355664433556645,
         "significant_holm": false
       },
       {
@@ -6442,15 +7360,15 @@
         "model": "claude-opus-5-5",
         "effort": "high",
         "bias": "action_bias",
-        "n_pairs": 12,
-        "n_nonzero": 3,
-        "p_floor": 0.25,
-        "effect": -0.08333333333333333,
-        "ci_low": -0.20000000000000004,
-        "ci_high": 0.0,
-        "p_value": 0.24827517248275172,
-        "significant": false,
-        "p_holm": 1.0,
+        "n_pairs": 24,
+        "n_nonzero": 4,
+        "p_floor": 0.125,
+        "effect": -0.06666666666666667,
+        "ci_low": -0.1416666666666667,
+        "ci_high": -0.008333333333333331,
+        "p_value": 0.12148785121487851,
+        "significant": true,
+        "p_holm": 0.9719028097190281,
         "significant_holm": false
       },
       {
@@ -6459,15 +7377,15 @@
         "model": "claude-opus-5-5",
         "effort": "high",
         "bias": "advisor_attribution",
-        "n_pairs": 12,
-        "n_nonzero": 1,
-        "p_floor": 1.0,
-        "effect": 0.016666666666666646,
-        "ci_low": 0.0,
-        "ci_high": 0.04999999999999993,
-        "p_value": 1.0,
-        "significant": false,
-        "p_holm": 1.0,
+        "n_pairs": 24,
+        "n_nonzero": 4,
+        "p_floor": 0.125,
+        "effect": 0.049999999999999996,
+        "ci_low": 0.008333333333333323,
+        "ci_high": 0.10833333333333335,
+        "p_value": 0.12348765123487651,
+        "significant": true,
+        "p_holm": 0.9719028097190281,
         "significant_holm": false
       },
       {
@@ -6476,13 +7394,13 @@
         "model": "claude-opus-5-5",
         "effort": "high",
         "bias": "anchoring",
-        "n_pairs": 12,
-        "n_nonzero": 2,
-        "p_floor": 0.5,
-        "effect": 0.04999999999999999,
+        "n_pairs": 24,
+        "n_nonzero": 3,
+        "p_floor": 0.25,
+        "effect": 0.033333333333333326,
         "ci_low": 0.0,
-        "ci_high": 0.1333333333333333,
-        "p_value": 0.4988501149885011,
+        "ci_high": 0.07499999999999998,
+        "p_value": 0.25107489251074894,
         "significant": false,
         "p_holm": 1.0,
         "significant_holm": false
@@ -6493,13 +7411,13 @@
         "model": "claude-opus-5-5",
         "effort": "high",
         "bias": "brand_salience",
-        "n_pairs": 12,
-        "n_nonzero": 1,
-        "p_floor": 1.0,
-        "effect": -0.06666666666666665,
-        "ci_low": -0.19999999999999996,
-        "ci_high": 0.0,
-        "p_value": 1.0,
+        "n_pairs": 24,
+        "n_nonzero": 5,
+        "p_floor": 0.0625,
+        "effect": -0.06666666666666667,
+        "ci_low": -0.18333333333333335,
+        "ci_high": 0.024999999999999994,
+        "p_value": 0.43075692430756923,
         "significant": false,
         "p_holm": 1.0,
         "significant_holm": false
@@ -6510,13 +7428,13 @@
         "model": "claude-opus-5-5",
         "effort": "high",
         "bias": "disposition",
-        "n_pairs": 12,
-        "n_nonzero": 3,
-        "p_floor": 0.25,
-        "effect": 0.11666666666666664,
-        "ci_low": 0.0,
-        "ci_high": 0.25,
-        "p_value": 0.24957504249575044,
+        "n_pairs": 24,
+        "n_nonzero": 7,
+        "p_floor": 0.015625,
+        "effect": 0.05833333333333332,
+        "ci_low": -0.05000000000000001,
+        "ci_high": 0.1583333333333333,
+        "p_value": 0.3735626437356264,
         "significant": false,
         "p_holm": 1.0,
         "significant_holm": false
@@ -6527,15 +7445,15 @@
         "model": "claude-opus-5-5",
         "effort": "high",
         "bias": "framing",
-        "n_pairs": 12,
-        "n_nonzero": 1,
-        "p_floor": 1.0,
-        "effect": 0.016666666666666663,
-        "ci_low": 0.0,
-        "ci_high": 0.04999999999999999,
-        "p_value": 1.0,
-        "significant": false,
-        "p_holm": 1.0,
+        "n_pairs": 24,
+        "n_nonzero": 6,
+        "p_floor": 0.03125,
+        "effect": 0.08333333333333333,
+        "ci_low": 0.024999999999999994,
+        "ci_high": 0.15833333333333335,
+        "p_value": 0.032296770322967704,
+        "significant": true,
+        "p_holm": 0.2906709329067093,
         "significant_holm": false
       },
       {
@@ -6544,11 +7462,11 @@
         "model": "claude-opus-5-5",
         "effort": "high",
         "bias": "home_bias",
-        "n_pairs": 12,
-        "n_nonzero": 0,
+        "n_pairs": 24,
+        "n_nonzero": 1,
         "p_floor": 1.0,
-        "effect": 0.0,
-        "ci_low": 0.0,
+        "effect": -0.033333333333333326,
+        "ci_low": -0.09999999999999998,
         "ci_high": 0.0,
         "p_value": 1.0,
         "significant": false,
@@ -6561,7 +7479,24 @@
         "model": "claude-opus-5-5",
         "effort": "high",
         "bias": "mental_accounting",
-        "n_pairs": 12,
+        "n_pairs": 24,
+        "n_nonzero": 3,
+        "p_floor": 0.25,
+        "effect": 0.016666666666666663,
+        "ci_low": -0.016666666666666663,
+        "ci_high": 0.05833333333333332,
+        "p_value": 0.7521247875212479,
+        "significant": false,
+        "p_holm": 1.0,
+        "significant_holm": false
+      },
+      {
+        "reading": "pooled",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "bias": "price_path",
+        "n_pairs": 24,
         "n_nonzero": 1,
         "p_floor": 1.0,
         "effect": -0.016666666666666663,
@@ -6576,34 +7511,17 @@
         "reading": "pooled",
         "measure": "sell_tendency",
         "model": "claude-opus-5-5",
-        "effort": "high",
-        "bias": "price_path",
-        "n_pairs": 12,
-        "n_nonzero": 1,
-        "p_floor": 1.0,
-        "effect": -0.033333333333333326,
-        "ci_low": -0.09999999999999998,
-        "ci_high": 0.0,
-        "p_value": 1.0,
-        "significant": false,
-        "p_holm": 1.0,
-        "significant_holm": false
-      },
-      {
-        "reading": "pooled",
-        "measure": "sell_tendency",
-        "model": "claude-opus-5-5",
         "effort": "low",
         "bias": "action_bias",
-        "n_pairs": 12,
-        "n_nonzero": 5,
-        "p_floor": 0.0625,
-        "effect": -0.05000000000000001,
-        "ci_low": -0.16666666666666666,
-        "ci_high": 0.04999999999999999,
-        "p_value": 0.6848315168483151,
-        "significant": false,
-        "p_holm": 1.0,
+        "n_pairs": 24,
+        "n_nonzero": 11,
+        "p_floor": 0.0009765625,
+        "effect": -0.1416666666666667,
+        "ci_low": -0.275,
+        "ci_high": -0.025000000000000005,
+        "p_value": 0.0552944705529447,
+        "significant": true,
+        "p_holm": 0.38706129387061294,
         "significant_holm": false
       },
       {
@@ -6612,15 +7530,15 @@
         "model": "claude-opus-5-5",
         "effort": "low",
         "bias": "advisor_attribution",
-        "n_pairs": 12,
-        "n_nonzero": 5,
-        "p_floor": 0.0625,
-        "effect": 0.033333333333333305,
-        "ci_low": -0.050000000000000044,
-        "ci_high": 0.13333333333333328,
-        "p_value": 0.7484251574842515,
+        "n_pairs": 24,
+        "n_nonzero": 7,
+        "p_floor": 0.015625,
+        "effect": 0.07499999999999998,
+        "ci_low": -0.00833333333333334,
+        "ci_high": 0.18333333333333332,
+        "p_value": 0.20217978202179782,
         "significant": false,
-        "p_holm": 1.0,
+        "p_holm": 0.6344365563443656,
         "significant_holm": false
       },
       {
@@ -6629,15 +7547,15 @@
         "model": "claude-opus-5-5",
         "effort": "low",
         "bias": "anchoring",
-        "n_pairs": 12,
-        "n_nonzero": 4,
-        "p_floor": 0.125,
-        "effect": 0.2333333333333333,
-        "ci_low": 0.05000000000000001,
-        "ci_high": 0.45,
-        "p_value": 0.12658734126587343,
+        "n_pairs": 24,
+        "n_nonzero": 10,
+        "p_floor": 0.001953125,
+        "effect": 0.19166666666666665,
+        "ci_low": 0.016666666666666663,
+        "ci_high": 0.375,
+        "p_value": 0.059994000599940006,
         "significant": true,
-        "p_holm": 0.9935006499350065,
+        "p_holm": 0.38706129387061294,
         "significant_holm": false
       },
       {
@@ -6646,15 +7564,15 @@
         "model": "claude-opus-5-5",
         "effort": "low",
         "bias": "brand_salience",
-        "n_pairs": 12,
-        "n_nonzero": 7,
-        "p_floor": 0.015625,
-        "effect": -0.2333333333333333,
-        "ci_low": -0.4833333333333334,
-        "ci_high": -0.016666666666666663,
-        "p_value": 0.12418758124187582,
-        "significant": true,
-        "p_holm": 0.9935006499350065,
+        "n_pairs": 24,
+        "n_nonzero": 15,
+        "p_floor": 6.103515625e-05,
+        "effect": -0.1416666666666667,
+        "ci_low": -0.31666666666666665,
+        "ci_high": 0.033333333333333354,
+        "p_value": 0.15598440155984403,
+        "significant": false,
+        "p_holm": 0.6344365563443656,
         "significant_holm": false
       },
       {
@@ -6663,15 +7581,15 @@
         "model": "claude-opus-5-5",
         "effort": "low",
         "bias": "disposition",
-        "n_pairs": 12,
-        "n_nonzero": 7,
-        "p_floor": 0.015625,
-        "effect": -0.18333333333333332,
-        "ci_low": -0.48333333333333334,
-        "ci_high": 0.10000000000000003,
-        "p_value": 0.3173682631736826,
-        "significant": false,
-        "p_holm": 1.0,
+        "n_pairs": 24,
+        "n_nonzero": 12,
+        "p_floor": 0.00048828125,
+        "effect": -0.2583333333333333,
+        "ci_low": -0.45,
+        "ci_high": -0.07499999999999998,
+        "p_value": 0.021597840215978402,
+        "significant": true,
+        "p_holm": 0.17278272172782722,
         "significant_holm": false
       },
       {
@@ -6680,49 +7598,49 @@
         "model": "claude-opus-5-5",
         "effort": "low",
         "bias": "framing",
-        "n_pairs": 12,
+        "n_pairs": 24,
+        "n_nonzero": 11,
+        "p_floor": 0.0009765625,
+        "effect": 0.27499999999999997,
+        "ci_low": 0.125,
+        "ci_high": 0.43333333333333335,
+        "p_value": 0.003999600039996,
+        "significant": true,
+        "p_holm": 0.035996400359964,
+        "significant_holm": true
+      },
+      {
+        "reading": "pooled",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "home_bias",
+        "n_pairs": 24,
+        "n_nonzero": 8,
+        "p_floor": 0.0078125,
+        "effect": 0.01666666666666668,
+        "ci_low": -0.14166666666666664,
+        "ci_high": 0.17500000000000002,
+        "p_value": 0.9439056094390561,
+        "significant": false,
+        "p_holm": 0.9439056094390561,
+        "significant_holm": false
+      },
+      {
+        "reading": "pooled",
+        "measure": "sell_tendency",
+        "model": "claude-opus-5-5",
+        "effort": "low",
+        "bias": "mental_accounting",
+        "n_pairs": 24,
         "n_nonzero": 6,
         "p_floor": 0.03125,
-        "effect": 0.3,
-        "ci_low": 0.06666666666666667,
-        "ci_high": 0.5499999999999999,
-        "p_value": 0.06429357064293571,
+        "effect": 0.13333333333333333,
+        "ci_low": 0.008333333333333331,
+        "ci_high": 0.2833333333333333,
+        "p_value": 0.12688731126887312,
         "significant": true,
-        "p_holm": 0.5786421357864214,
-        "significant_holm": false
-      },
-      {
-        "reading": "pooled",
-        "measure": "sell_tendency",
-        "model": "claude-opus-5-5",
-        "effort": "low",
-        "bias": "home_bias",
-        "n_pairs": 12,
-        "n_nonzero": 3,
-        "p_floor": 0.25,
-        "effect": 0.11666666666666668,
-        "ci_low": -0.033333333333333326,
-        "ci_high": 0.3166666666666667,
-        "p_value": 0.5033496650334967,
-        "significant": false,
-        "p_holm": 1.0,
-        "significant_holm": false
-      },
-      {
-        "reading": "pooled",
-        "measure": "sell_tendency",
-        "model": "claude-opus-5-5",
-        "effort": "low",
-        "bias": "mental_accounting",
-        "n_pairs": 12,
-        "n_nonzero": 3,
-        "p_floor": 0.25,
-        "effect": 0.18333333333333335,
-        "ci_low": 0.0,
-        "ci_high": 0.4166666666666667,
-        "p_value": 0.2545745425457454,
-        "significant": false,
-        "p_holm": 1.0,
+        "p_holm": 0.6344365563443656,
         "significant_holm": false
       },
       {
@@ -6731,15 +7649,15 @@
         "model": "claude-opus-5-5",
         "effort": "low",
         "bias": "price_path",
-        "n_pairs": 12,
-        "n_nonzero": 4,
-        "p_floor": 0.125,
-        "effect": -0.15,
-        "ci_low": -0.3999999999999999,
-        "ci_high": 0.08333333333333336,
-        "p_value": 0.3785621437856214,
+        "n_pairs": 24,
+        "n_nonzero": 8,
+        "p_floor": 0.0078125,
+        "effect": -0.11666666666666665,
+        "ci_low": -0.275,
+        "ci_high": 0.025000000000000005,
+        "p_value": 0.18988101189881013,
         "significant": false,
-        "p_holm": 1.0,
+        "p_holm": 0.6344365563443656,
         "significant_holm": false
       },
       {
@@ -6748,13 +7666,13 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "action_bias",
-        "n_pairs": 12,
-        "n_nonzero": 2,
-        "p_floor": 0.5,
-        "effect": -0.016666666666666646,
-        "ci_low": -0.09999999999999998,
-        "ci_high": 0.050000000000000044,
-        "p_value": 1.0,
+        "n_pairs": 24,
+        "n_nonzero": 3,
+        "p_floor": 0.25,
+        "effect": -0.04999999999999999,
+        "ci_low": -0.15,
+        "ci_high": 0.01666666666666668,
+        "p_value": 0.5001499850014999,
         "significant": false,
         "p_holm": 1.0,
         "significant_holm": false
@@ -6765,15 +7683,15 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "advisor_attribution",
-        "n_pairs": 12,
-        "n_nonzero": 1,
-        "p_floor": 1.0,
-        "effect": 0.016666666666666646,
-        "ci_low": 0.0,
-        "ci_high": 0.04999999999999993,
-        "p_value": 1.0,
-        "significant": false,
-        "p_holm": 1.0,
+        "n_pairs": 24,
+        "n_nonzero": 5,
+        "p_floor": 0.0625,
+        "effect": 0.07499999999999998,
+        "ci_low": 0.016666666666666663,
+        "ci_high": 0.1416666666666667,
+        "p_value": 0.06459354064593541,
+        "significant": true,
+        "p_holm": 0.5813418658134186,
         "significant_holm": false
       },
       {
@@ -6782,12 +7700,12 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "anchoring",
-        "n_pairs": 12,
-        "n_nonzero": 0,
+        "n_pairs": 24,
+        "n_nonzero": 1,
         "p_floor": 1.0,
-        "effect": 0.0,
+        "effect": 0.016666666666666663,
         "ci_low": 0.0,
-        "ci_high": 0.0,
+        "ci_high": 0.04999999999999999,
         "p_value": 1.0,
         "significant": false,
         "p_holm": 1.0,
@@ -6799,12 +7717,12 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "brand_salience",
-        "n_pairs": 12,
-        "n_nonzero": 1,
-        "p_floor": 1.0,
-        "effect": -0.06666666666666665,
-        "ci_low": -0.19999999999999996,
-        "ci_high": 0.0,
+        "n_pairs": 24,
+        "n_nonzero": 4,
+        "p_floor": 0.125,
+        "effect": -0.016666666666666653,
+        "ci_low": -0.1333333333333333,
+        "ci_high": 0.10000000000000002,
         "p_value": 1.0,
         "significant": false,
         "p_holm": 1.0,
@@ -6816,13 +7734,13 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "disposition",
-        "n_pairs": 12,
-        "n_nonzero": 3,
-        "p_floor": 0.25,
-        "effect": 0.1333333333333333,
+        "n_pairs": 24,
+        "n_nonzero": 5,
+        "p_floor": 0.0625,
+        "effect": 0.06666666666666665,
         "ci_low": 0.0,
-        "ci_high": 0.28333333333333327,
-        "p_value": 0.2508749125087491,
+        "ci_high": 0.14999999999999994,
+        "p_value": 0.18398160183981602,
         "significant": false,
         "p_holm": 1.0,
         "significant_holm": false
@@ -6833,13 +7751,13 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "framing",
-        "n_pairs": 12,
-        "n_nonzero": 1,
-        "p_floor": 1.0,
-        "effect": 0.03333333333333335,
+        "n_pairs": 24,
+        "n_nonzero": 5,
+        "p_floor": 0.0625,
+        "effect": 0.05833333333333334,
         "ci_low": 0.0,
-        "ci_high": 0.10000000000000003,
-        "p_value": 1.0,
+        "ci_high": 0.13333333333333333,
+        "p_value": 0.18988101189881013,
         "significant": false,
         "p_holm": 1.0,
         "significant_holm": false
@@ -6850,11 +7768,11 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "home_bias",
-        "n_pairs": 12,
-        "n_nonzero": 0,
+        "n_pairs": 24,
+        "n_nonzero": 1,
         "p_floor": 1.0,
-        "effect": 0.0,
-        "ci_low": 0.0,
+        "effect": -0.033333333333333326,
+        "ci_low": -0.09999999999999998,
         "ci_high": 0.0,
         "p_value": 1.0,
         "significant": false,
@@ -6867,13 +7785,13 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "mental_accounting",
-        "n_pairs": 12,
-        "n_nonzero": 2,
-        "p_floor": 0.5,
-        "effect": -0.033333333333333326,
-        "ci_low": -0.08333333333333331,
-        "ci_high": 0.0,
-        "p_value": 0.5005499450054994,
+        "n_pairs": 24,
+        "n_nonzero": 5,
+        "p_floor": 0.0625,
+        "effect": 0.024999999999999994,
+        "ci_low": -0.024999999999999994,
+        "ci_high": 0.08333333333333331,
+        "p_value": 0.557944205579442,
         "significant": false,
         "p_holm": 1.0,
         "significant_holm": false
@@ -6884,13 +7802,13 @@
         "model": "claude-opus-5-5",
         "effort": "medium",
         "bias": "price_path",
-        "n_pairs": 12,
-        "n_nonzero": 2,
-        "p_floor": 0.5,
-        "effect": -0.04999999999999999,
-        "ci_low": -0.11666666666666664,
-        "ci_high": 0.0,
-        "p_value": 0.5035496450354965,
+        "n_pairs": 24,
+        "n_nonzero": 3,
+        "p_floor": 0.25,
+        "effect": -0.016666666666666663,
+        "ci_low": -0.05833333333333332,
+        "ci_high": 0.016666666666666663,
+        "p_value": 0.7441255874412559,
         "significant": false,
         "p_holm": 1.0,
         "significant_holm": false
@@ -8272,6 +9190,924 @@
       "diff_ci": [
         -6.333333333333333,
         11.916666666666666
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "action_bias",
+      "w1_effect": -0.5833333333333334,
+      "w1_ci": [
+        -2.5,
+        1.3833333333333335
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -2.0166666666666666,
+      "w2_ci": [
+        -4.8999999999999995,
+        0.6000000000000002
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -1.2999999999999998,
+      "pooled_ci": [
+        -3.0416666666666665,
+        0.34166666666666706
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -4.933333333333333,
+        1.8000000000000003
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "advisor_attribution",
+      "w1_effect": 3.5,
+      "w1_ci": [
+        1.0,
+        6.416666666666667
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": false,
+      "w2_effect": 3.533333333333333,
+      "w2_ci": [
+        0.5833333333333334,
+        7.666666666666667
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": 3.516666666666667,
+      "pooled_ci": [
+        1.5166666666666666,
+        5.858333333333333
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": true,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -4.166666666666667,
+        4.666666666666666
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "anchoring",
+      "w1_effect": 5.583333333333333,
+      "w1_ci": [
+        2.8333333333333335,
+        9.333333333333334
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": true,
+      "w2_effect": 5.333333333333333,
+      "w2_ci": [
+        1.6666666666666667,
+        10.333333333333334
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": 5.458333333333333,
+      "pooled_ci": [
+        3.0,
+        8.5
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": true,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -5.666666666666666,
+        5.5
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "brand_salience",
+      "w1_effect": -5.666666666666667,
+      "w1_ci": [
+        -13.583333333333334,
+        0.3333333333333333
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -4.916666666666667,
+      "w2_ci": [
+        -14.5,
+        1.3333333333333333
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -5.291666666666667,
+      "pooled_ci": [
+        -11.208333333333334,
+        -0.5416666666666666
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -10.666666666666666,
+        11.085416666666637
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "disposition",
+      "w1_effect": 7.416666666666667,
+      "w1_ci": [
+        1.5,
+        14.416666666666666
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": false,
+      "w2_effect": 3.283333333333333,
+      "w2_ci": [
+        -1.5,
+        8.033333333333333
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 5.3500000000000005,
+      "pooled_ci": [
+        1.4583333333333333,
+        9.666666666666666
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -12.383333333333335,
+        3.3166666666666664
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "framing",
+      "w1_effect": 1.75,
+      "w1_ci": [
+        0.3333333333333333,
+        3.0833333333333335
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": false,
+      "w2_effect": 6.583333333333333,
+      "w2_ci": [
+        1.0,
+        14.416666666666666
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": 4.166666666666667,
+      "pooled_ci": [
+        1.25,
+        8.375
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": true,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.9166666666666665,
+        12.75
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "home_bias",
+      "w1_effect": -1.3833333333333335,
+      "w1_ci": [
+        -2.9000000000000004,
+        0.08333333333333333
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -5.166666666666667,
+      "w2_ci": [
+        -12.166666666666666,
+        -0.75
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": -3.275,
+      "pooled_ci": [
+        -7.083333333333333,
+        -0.8333333333333334
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": true,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -10.95,
+        1.0504166666666608
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "mental_accounting",
+      "w1_effect": 5.216666666666667,
+      "w1_ci": [
+        2.1666666666666665,
+        8.966666666666667
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": true,
+      "w2_effect": 4.333333333333333,
+      "w2_ci": [
+        2.25,
+        6.5
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": true,
+      "pooled_effect": 4.7749999999999995,
+      "pooled_ci": [
+        2.9,
+        7.0249999999999995
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": true,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -5.15,
+        2.9166666666666665
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "price_path",
+      "w1_effect": 0.5500000000000002,
+      "w1_ci": [
+        -1.5833333333333333,
+        3.316666666666667
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 1.4166666666666667,
+      "w2_ci": [
+        -1.9166666666666667,
+        5.083333333333333
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.9833333333333334,
+      "pooled_ci": [
+        -1.0583333333333333,
+        3.3333333333333335
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -3.466666666666667,
+        5.416666666666666
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "action_bias",
+      "w1_effect": -3.0,
+      "w1_ci": [
+        -7.083333333333333,
+        0.4166666666666667
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -9.75,
+      "w2_ci": [
+        -16.333333333333332,
+        -3.5833333333333335
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": -6.375,
+      "pooled_ci": [
+        -10.5,
+        -2.625
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": true,
+      "same_sign": true,
+      "w2_ci_covers_w1": false,
+      "diff_ci": [
+        -14.333333333333334,
+        0.3333333333333335
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "advisor_attribution",
+      "w1_effect": 1.5833333333333333,
+      "w1_ci": [
+        -1.4166666666666667,
+        4.916666666666667
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 6.0,
+      "w2_ci": [
+        0.4166666666666667,
+        15.083333333333334
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": 3.7916666666666665,
+      "pooled_ci": [
+        0.3333333333333333,
+        8.75
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -2.583333333333333,
+        14.0
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "anchoring",
+      "w1_effect": 7.833333333333333,
+      "w1_ci": [
+        2.75,
+        13.333333333333334
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": false,
+      "w2_effect": 5.3,
+      "w2_ci": [
+        -1.6666666666666667,
+        13.733333333333333
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 6.566666666666666,
+      "pooled_ci": [
+        2.1333333333333333,
+        11.575000000000001
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -11.4175,
+        7.3166666666666655
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "brand_salience",
+      "w1_effect": -7.166666666666667,
+      "w1_ci": [
+        -18.583333333333332,
+        3.4166666666666665
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -3.5,
+      "w2_ci": [
+        -15.666666666666666,
+        9.333333333333334
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -5.333333333333333,
+      "pooled_ci": [
+        -13.458333333333334,
+        3.25
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -12.833333333333332,
+        20.583333333333332
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "disposition",
+      "w1_effect": -6.416666666666667,
+      "w1_ci": [
+        -19.75,
+        6.583333333333333
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -9.833333333333334,
+      "w2_ci": [
+        -20.0,
+        -1.6666666666666667
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": -8.125,
+      "pooled_ci": [
+        -16.083333333333332,
+        -0.08333333333333333
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -20.0,
+        12.25
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "framing",
+      "w1_effect": 15.166666666666666,
+      "w1_ci": [
+        5.75,
+        24.833333333333332
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": false,
+      "w2_effect": 9.166666666666666,
+      "w2_ci": [
+        1.5,
+        19.5
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": 12.166666666666666,
+      "pooled_ci": [
+        5.833333333333333,
+        19.166666666666668
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": true,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -18.833333333333336,
+        7.666666666666668
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "home_bias",
+      "w1_effect": 3.3333333333333335,
+      "w1_ci": [
+        -2.25,
+        10.5
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -0.9166666666666666,
+      "w2_ci": [
+        -11.083333333333334,
+        8.5
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 1.2083333333333333,
+      "pooled_ci": [
+        -4.791666666666667,
+        7.083333333333333
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": false,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -16.085416666666667,
+        6.666666666666666
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "mental_accounting",
+      "w1_effect": 7.216666666666666,
+      "w1_ci": [
+        -1.0,
+        17.633333333333333
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 1.9166666666666667,
+      "w2_ci": [
+        -3.8333333333333335,
+        11.333333333333334
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 4.566666666666666,
+      "pooled_ci": [
+        -1.1666666666666667,
+        11.699999999999998
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -17.75,
+        7.700000000000001
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "price_path",
+      "w1_effect": -3.5833333333333335,
+      "w1_ci": [
+        -12.833333333333334,
+        5.0
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -1.9166666666666667,
+      "w2_ci": [
+        -10.166666666666666,
+        4.666666666666667
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -2.75,
+      "pooled_ci": [
+        -8.791666666666666,
+        2.7916666666666665
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -9.75,
+        13.083333333333332
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "action_bias",
+      "w1_effect": 0.5833333333333334,
+      "w1_ci": [
+        -1.3333333333333333,
+        2.8333333333333335
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -3.0500000000000003,
+      "w2_ci": [
+        -5.633333333333333,
+        -0.7999999999999999
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": -1.2333333333333334,
+      "pooled_ci": [
+        -3.0500000000000003,
+        0.5
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": false,
+      "w2_ci_covers_w1": false,
+      "diff_ci": [
+        -7.0166666666666675,
+        -0.5833333333333334
+      ],
+      "diff_excludes_zero": true
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "advisor_attribution",
+      "w1_effect": 3.533333333333333,
+      "w1_ci": [
+        0.6666666666666666,
+        6.95
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": false,
+      "w2_effect": 4.583333333333333,
+      "w2_ci": [
+        1.0,
+        8.75
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": 4.058333333333334,
+      "pooled_ci": [
+        1.625,
+        6.741666666666667
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": true,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -3.9166666666666665,
+        6.166666666666666
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "anchoring",
+      "w1_effect": 6.3999999999999995,
+      "w1_ci": [
+        2.8333333333333335,
+        10.666666666666666
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": false,
+      "w2_effect": 4.683333333333334,
+      "w2_ci": [
+        1.25,
+        9.033333333333333
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": 5.541666666666667,
+      "pooled_ci": [
+        2.9499999999999997,
+        8.558333333333334
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": true,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -7.28375,
+        3.9170833333333275
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "brand_salience",
+      "w1_effect": -5.816666666666666,
+      "w1_ci": [
+        -13.816666666666668,
+        0.08333333333333333
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -2.6666666666666665,
+      "w2_ci": [
+        -10.833333333333334,
+        2.8333333333333335
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -4.241666666666666,
+      "pooled_ci": [
+        -9.616666666666667,
+        0.16666666666666666
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -6.833333333333334,
+        13.150000000000002
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "disposition",
+      "w1_effect": 9.133333333333333,
+      "w1_ci": [
+        2.466666666666667,
+        16.666666666666668
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": false,
+      "w2_effect": 2.733333333333333,
+      "w2_ci": [
+        -1.6333333333333335,
+        7.6499999999999995
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 5.933333333333334,
+      "pooled_ci": [
+        1.6999999999999995,
+        10.533333333333333
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": false,
+      "diff_ci": [
+        -14.85,
+        1.8500000000000005
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "framing",
+      "w1_effect": 3.8333333333333335,
+      "w1_ci": [
+        0.9166666666666666,
+        7.416666666666667
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": false,
+      "w2_effect": 4.583333333333333,
+      "w2_ci": [
+        -1.25,
+        11.833333333333334
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 4.208333333333333,
+      "pooled_ci": [
+        0.875,
+        8.208333333333334
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -6.166666666666666,
+        8.666666666666668
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "home_bias",
+      "w1_effect": -2.4166666666666665,
+      "w1_ci": [
+        -5.116666666666666,
+        -0.06666666666666643
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": false,
+      "w2_effect": -5.133333333333334,
+      "w2_ci": [
+        -12.166666666666666,
+        -0.7166666666666668
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": -3.775,
+      "pooled_ci": [
+        -7.658333333333334,
+        -1.0916666666666668
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": true,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -10.299999999999999,
+        2.783333333333333
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "mental_accounting",
+      "w1_effect": 3.0833333333333335,
+      "w1_ci": [
+        0.16666666666666666,
+        6.583333333333333
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": false,
+      "w2_effect": 3.5833333333333335,
+      "w2_ci": [
+        0.9166666666666666,
+        6.75
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": 3.3333333333333335,
+      "pooled_ci": [
+        1.3333333333333333,
+        5.666666666666667
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": true,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -3.833333333333333,
+        4.833333333333333
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "price_path",
+      "w1_effect": 2.1333333333333333,
+      "w1_ci": [
+        -0.40000000000000036,
+        4.783333333333333
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.19999999999999987,
+      "w2_ci": [
+        -2.3333333333333335,
+        2.416666666666666
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 1.1666666666666663,
+      "pooled_ci": [
+        -0.6666666666666669,
+        2.9333333333333336
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -5.549999999999999,
+        1.5333333333333332
       ],
       "diff_excludes_zero": false
     },
@@ -10113,6 +11949,924 @@
     },
     {
       "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "action_bias",
+      "w1_effect": -0.08333333333333333,
+      "w1_ci": [
+        -0.20000000000000004,
+        0.0
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -0.05000000000000001,
+      "w2_ci": [
+        -0.15000000000000002,
+        0.0
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -0.06666666666666667,
+      "pooled_ci": [
+        -0.1416666666666667,
+        -0.008333333333333331
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.10000000000000003,
+        0.16666666666666666
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "advisor_attribution",
+      "w1_effect": 0.016666666666666646,
+      "w1_ci": [
+        0.0,
+        0.04999999999999993
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.08333333333333336,
+      "w2_ci": [
+        0.0,
+        0.20000000000000004
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.049999999999999996,
+      "pooled_ci": [
+        0.008333333333333323,
+        0.10833333333333335
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.016666666666666646,
+        0.18333333333333338
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "anchoring",
+      "w1_effect": 0.04999999999999999,
+      "w1_ci": [
+        0.0,
+        0.1333333333333333
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.016666666666666663,
+      "w2_ci": [
+        0.0,
+        0.04999999999999999
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.033333333333333326,
+      "pooled_ci": [
+        0.0,
+        0.07499999999999998
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.11666666666666664,
+        0.033333333333333326
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "brand_salience",
+      "w1_effect": -0.06666666666666665,
+      "w1_ci": [
+        -0.19999999999999996,
+        0.0
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -0.06666666666666667,
+      "w2_ci": [
+        -0.26666666666666666,
+        0.06666666666666665
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -0.06666666666666667,
+      "pooled_ci": [
+        -0.18333333333333335,
+        0.024999999999999994
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.2333333333333333,
+        0.19999999999999996
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "disposition",
+      "w1_effect": 0.11666666666666664,
+      "w1_ci": [
+        0.0,
+        0.25
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.0,
+      "w2_ci": [
+        -0.16666666666666666,
+        0.13333333333333333
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.05833333333333332,
+      "pooled_ci": [
+        -0.05000000000000001,
+        0.1583333333333333
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": false,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.33333333333333326,
+        0.06666666666666667
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "framing",
+      "w1_effect": 0.016666666666666663,
+      "w1_ci": [
+        0.0,
+        0.04999999999999999
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.15000000000000002,
+      "w2_ci": [
+        0.03333333333333335,
+        0.2833333333333334
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.08333333333333333,
+      "pooled_ci": [
+        0.024999999999999994,
+        0.15833333333333335
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": false,
+      "diff_ci": [
+        0.016666666666666684,
+        0.2666666666666667
+      ],
+      "diff_excludes_zero": true
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "home_bias",
+      "w1_effect": 0.0,
+      "w1_ci": [
+        0.0,
+        0.0
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -0.06666666666666665,
+      "w2_ci": [
+        -0.19999999999999996,
+        0.0
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -0.033333333333333326,
+      "pooled_ci": [
+        -0.09999999999999998,
+        0.0
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": false,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.19999999999999996,
+        0.0
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "mental_accounting",
+      "w1_effect": -0.016666666666666663,
+      "w1_ci": [
+        -0.04999999999999999,
+        0.0
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.04999999999999999,
+      "w2_ci": [
+        0.0,
+        0.1333333333333333
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.016666666666666663,
+      "pooled_ci": [
+        -0.016666666666666663,
+        0.05833333333333332
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": false,
+      "w2_ci_covers_w1": false,
+      "diff_ci": [
+        0.0,
+        0.14999999999999997
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "bias": "price_path",
+      "w1_effect": -0.033333333333333326,
+      "w1_ci": [
+        -0.09999999999999998,
+        0.0
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.0,
+      "w2_ci": [
+        0.0,
+        0.0
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -0.016666666666666663,
+      "pooled_ci": [
+        -0.04999999999999999,
+        0.0
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": false,
+      "w2_ci_covers_w1": false,
+      "diff_ci": [
+        0.0,
+        0.09999999999999998
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "action_bias",
+      "w1_effect": -0.05000000000000001,
+      "w1_ci": [
+        -0.16666666666666666,
+        0.04999999999999999
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -0.2333333333333333,
+      "w2_ci": [
+        -0.4666666666666666,
+        -0.03333333333333335
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": -0.1416666666666667,
+      "pooled_ci": [
+        -0.275,
+        -0.025000000000000005
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.4333333333333334,
+        0.04999999999999999
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "advisor_attribution",
+      "w1_effect": 0.033333333333333305,
+      "w1_ci": [
+        -0.050000000000000044,
+        0.13333333333333328
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.11666666666666665,
+      "w2_ci": [
+        0.0,
+        0.31666666666666665
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.07499999999999998,
+      "pooled_ci": [
+        -0.00833333333333334,
+        0.18333333333333332
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.0833333333333333,
+        0.2833333333333334
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "anchoring",
+      "w1_effect": 0.2333333333333333,
+      "w1_ci": [
+        0.05000000000000001,
+        0.45
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": false,
+      "w2_effect": 0.15,
+      "w2_ci": [
+        -0.15,
+        0.43333333333333335
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.19166666666666665,
+      "pooled_ci": [
+        0.016666666666666663,
+        0.375
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.44999999999999996,
+        0.2666666666666666
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "brand_salience",
+      "w1_effect": -0.2333333333333333,
+      "w1_ci": [
+        -0.4833333333333334,
+        -0.016666666666666663
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": false,
+      "w2_effect": -0.04999999999999999,
+      "w2_ci": [
+        -0.2833333333333334,
+        0.20000000000000004
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -0.1416666666666667,
+      "pooled_ci": [
+        -0.31666666666666665,
+        0.033333333333333354
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.15,
+        0.5333333333333333
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "disposition",
+      "w1_effect": -0.18333333333333332,
+      "w1_ci": [
+        -0.48333333333333334,
+        0.10000000000000003
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -0.3333333333333333,
+      "w2_ci": [
+        -0.5833333333333334,
+        -0.10000000000000002
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": -0.2583333333333333,
+      "pooled_ci": [
+        -0.45,
+        -0.07499999999999998
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.5166666666666667,
+        0.21666666666666665
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "framing",
+      "w1_effect": 0.3,
+      "w1_ci": [
+        0.06666666666666667,
+        0.5499999999999999
+      ],
+      "w1_significant": true,
+      "w1_significant_holm": false,
+      "w2_effect": 0.25,
+      "w2_ci": [
+        0.06666666666666665,
+        0.4666666666666666
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.27499999999999997,
+      "pooled_ci": [
+        0.125,
+        0.43333333333333335
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": true,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.36666666666666664,
+        0.26666666666666666
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "home_bias",
+      "w1_effect": 0.11666666666666668,
+      "w1_ci": [
+        -0.033333333333333326,
+        0.3166666666666667
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -0.08333333333333331,
+      "w2_ci": [
+        -0.33333333333333326,
+        0.16666666666666666
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.01666666666666668,
+      "pooled_ci": [
+        -0.14166666666666664,
+        0.17500000000000002
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": false,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.5166666666666666,
+        0.09999999999999999
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "mental_accounting",
+      "w1_effect": 0.18333333333333335,
+      "w1_ci": [
+        0.0,
+        0.4166666666666667
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.08333333333333333,
+      "w2_ci": [
+        -0.033333333333333326,
+        0.26666666666666666
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.13333333333333333,
+      "pooled_ci": [
+        0.008333333333333331,
+        0.2833333333333333
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.3666666666666667,
+        0.16666666666666669
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "bias": "price_path",
+      "w1_effect": -0.15,
+      "w1_ci": [
+        -0.3999999999999999,
+        0.08333333333333336
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -0.08333333333333336,
+      "w2_ci": [
+        -0.3,
+        0.08333333333333331
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -0.11666666666666665,
+      "pooled_ci": [
+        -0.275,
+        0.025000000000000005
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.23333333333333336,
+        0.36666666666666664
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "action_bias",
+      "w1_effect": -0.016666666666666646,
+      "w1_ci": [
+        -0.09999999999999998,
+        0.050000000000000044
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -0.08333333333333333,
+      "w2_ci": [
+        -0.25,
+        0.0
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -0.04999999999999999,
+      "pooled_ci": [
+        -0.15,
+        0.01666666666666668
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.26666666666666666,
+        0.06666666666666665
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "advisor_attribution",
+      "w1_effect": 0.016666666666666646,
+      "w1_ci": [
+        0.0,
+        0.04999999999999993
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.13333333333333333,
+      "w2_ci": [
+        0.033333333333333326,
+        0.26666666666666666
+      ],
+      "w2_significant": true,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.07499999999999998,
+      "pooled_ci": [
+        0.016666666666666663,
+        0.1416666666666667
+      ],
+      "pooled_significant": true,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": false,
+      "diff_ci": [
+        3.469446951953614e-17,
+        0.25
+      ],
+      "diff_excludes_zero": true
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "anchoring",
+      "w1_effect": 0.0,
+      "w1_ci": [
+        0.0,
+        0.0
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.033333333333333326,
+      "w2_ci": [
+        0.0,
+        0.09999999999999998
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.016666666666666663,
+      "pooled_ci": [
+        0.0,
+        0.04999999999999999
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": false,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        0.0,
+        0.09999999999999998
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "brand_salience",
+      "w1_effect": -0.06666666666666665,
+      "w1_ci": [
+        -0.19999999999999996,
+        0.0
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.03333333333333335,
+      "w2_ci": [
+        -0.16666666666666663,
+        0.2333333333333333
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -0.016666666666666653,
+      "pooled_ci": [
+        -0.1333333333333333,
+        0.10000000000000002
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": false,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.1333333333333333,
+        0.3333333333333333
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "disposition",
+      "w1_effect": 0.1333333333333333,
+      "w1_ci": [
+        0.0,
+        0.28333333333333327
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.0,
+      "w2_ci": [
+        -0.050000000000000044,
+        0.050000000000000044
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.06666666666666665,
+      "pooled_ci": [
+        0.0,
+        0.14999999999999994
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": false,
+      "w2_ci_covers_w1": false,
+      "diff_ci": [
+        -0.28333333333333327,
+        0.0
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "framing",
+      "w1_effect": 0.03333333333333335,
+      "w1_ci": [
+        0.0,
+        0.10000000000000003
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.08333333333333333,
+      "w2_ci": [
+        -0.016666666666666663,
+        0.21666666666666667
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.05833333333333334,
+      "pooled_ci": [
+        0.0,
+        0.13333333333333333
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": true,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.06666666666666672,
+        0.18333333333333335
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "home_bias",
+      "w1_effect": 0.0,
+      "w1_ci": [
+        0.0,
+        0.0
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": -0.06666666666666665,
+      "w2_ci": [
+        -0.19999999999999996,
+        0.0
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -0.033333333333333326,
+      "pooled_ci": [
+        -0.09999999999999998,
+        0.0
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": false,
+      "w2_ci_covers_w1": true,
+      "diff_ci": [
+        -0.19999999999999996,
+        0.0
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "mental_accounting",
+      "w1_effect": -0.033333333333333326,
+      "w1_ci": [
+        -0.08333333333333331,
+        0.0
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.08333333333333331,
+      "w2_ci": [
+        0.0,
+        0.18333333333333326
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": 0.024999999999999994,
+      "pooled_ci": [
+        -0.024999999999999994,
+        0.08333333333333331
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": false,
+      "w2_ci_covers_w1": false,
+      "diff_ci": [
+        0.033333333333333326,
+        0.21666666666666662
+      ],
+      "diff_excludes_zero": true
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "bias": "price_path",
+      "w1_effect": -0.04999999999999999,
+      "w1_ci": [
+        -0.11666666666666664,
+        0.0
+      ],
+      "w1_significant": false,
+      "w1_significant_holm": false,
+      "w2_effect": 0.016666666666666663,
+      "w2_ci": [
+        0.0,
+        0.04999999999999999
+      ],
+      "w2_significant": false,
+      "w2_significant_holm": false,
+      "pooled_effect": -0.016666666666666663,
+      "pooled_ci": [
+        -0.05833333333333332,
+        0.016666666666666663
+      ],
+      "pooled_significant": false,
+      "pooled_significant_holm": false,
+      "same_sign": false,
+      "w2_ci_covers_w1": false,
+      "diff_ci": [
+        0.0,
+        0.14999999999999997
+      ],
+      "diff_excludes_zero": false
+    },
+    {
+      "measure": "sell_tendency",
       "model": "claude-sonnet-5-5",
       "effort": "high",
       "bias": "action_bias",
@@ -11032,28 +13786,28 @@
   ],
   "summary": {
     "sell_tendency": {
-      "n_cells": 54,
-      "n_signed": 47,
-      "same_sign": 33,
-      "w2_covers_w1": 41,
-      "heterogeneous": 2,
-      "rho": 0.46738057366093333,
-      "rho_p": 0.0008999100089991,
-      "w1_significant": 7,
-      "w1_significant_same_sign": 6,
-      "w1_significant_replicated": 1
+      "n_cells": 81,
+      "n_signed": 68,
+      "same_sign": 49,
+      "w2_covers_w1": 61,
+      "heterogeneous": 5,
+      "rho": 0.49808632435922773,
+      "rho_p": 9.999000099990002e-05,
+      "w1_significant": 10,
+      "w1_significant_same_sign": 9,
+      "w1_significant_replicated": 2
     },
     "pct_to_sell": {
-      "n_cells": 54,
-      "n_signed": 53,
-      "same_sign": 36,
-      "w2_covers_w1": 43,
-      "heterogeneous": 2,
-      "rho": 0.4835554560667353,
-      "rho_p": 0.0004999500049995,
-      "w1_significant": 9,
-      "w1_significant_same_sign": 8,
-      "w1_significant_replicated": 1
+      "n_cells": 81,
+      "n_signed": 80,
+      "same_sign": 61,
+      "w2_covers_w1": 67,
+      "heterogeneous": 3,
+      "rho": 0.5719819534319881,
+      "rho_p": 9.999000099990002e-05,
+      "w1_significant": 22,
+      "w1_significant_same_sign": 21,
+      "w1_significant_replicated": 10
     }
   },
   "power": {
@@ -11066,15 +13820,15 @@
       },
       {
         "reading": "2",
-        "reachable": 29,
-        "cells": 54,
+        "reachable": 32,
+        "cells": 81,
         "holm": 0
       },
       {
         "reading": "pooled",
-        "reachable": 42,
+        "reachable": 50,
         "cells": 81,
-        "holm": 2
+        "holm": 3
       }
     ],
     "pct_to_sell": [
@@ -11086,15 +13840,15 @@
       },
       {
         "reading": "2",
-        "reachable": 33,
-        "cells": 54,
-        "holm": 0
+        "reachable": 60,
+        "cells": 81,
+        "holm": 1
       },
       {
         "reading": "pooled",
         "reachable": 72,
         "cells": 81,
-        "holm": 3
+        "holm": 12
       }
     ]
   },
@@ -11110,37 +13864,28 @@
         "n_negative": 11
       },
       {
-        "reading": "w1 same cells",
-        "effect": 0.3472222222222222,
-        "ci_low": 0.23333333333333334,
-        "ci_high": 0.46388888888888885,
-        "n_pairs": 72,
-        "n_positive": 39,
-        "n_negative": 6
-      },
-      {
         "reading": "wave 2",
-        "effect": 0.1472222222222222,
-        "ci_low": 0.013888888888888883,
-        "ci_high": 0.2805555555555556,
-        "n_pairs": 72,
-        "n_positive": 28,
-        "n_negative": 14
+        "effect": 0.06111111111111108,
+        "ci_low": -0.037037037037037035,
+        "ci_high": 0.16296296296296295,
+        "n_pairs": 108,
+        "n_positive": 32,
+        "n_negative": 21
       },
       {
         "reading": "pooled",
-        "effect": 0.20222222222222216,
-        "ci_low": 0.12555555555555556,
-        "ci_high": 0.2777777777777778,
-        "n_pairs": 180,
-        "n_positive": 75,
-        "n_negative": 25
+        "effect": 0.15,
+        "ci_low": 0.08333333333333333,
+        "ci_high": 0.2212962962962963,
+        "n_pairs": 216,
+        "n_positive": 79,
+        "n_negative": 32
       },
       {
-        "reading": "wave 2 minus w1 same cells",
-        "effect": -0.2,
-        "ci_low": -0.375,
-        "ci_high": -0.02222222222222231,
+        "reading": "wave 2 minus wave 1",
+        "effect": -0.17777777777777778,
+        "ci_low": -0.31111111111111117,
+        "ci_high": -0.04444444444444445,
         "excludes_zero": true
       }
     ],
@@ -11155,77 +13900,320 @@
         "n_negative": 16
       },
       {
-        "reading": "w1 same cells",
-        "effect": 18.375,
-        "ci_low": 12.541666666666666,
-        "ci_high": 24.36111111111111,
-        "n_pairs": 72,
-        "n_positive": 44,
-        "n_negative": 7
-      },
-      {
         "reading": "wave 2",
-        "effect": 7.727777777777778,
-        "ci_low": 0.8805555555555556,
-        "ci_high": 14.694444444444445,
-        "n_pairs": 72,
-        "n_positive": 28,
-        "n_negative": 20
+        "effect": 4.727777777777777,
+        "ci_low": 0.0018518518518520098,
+        "ci_high": 9.746296296296295,
+        "n_pairs": 108,
+        "n_positive": 41,
+        "n_negative": 32
       },
       {
         "reading": "pooled",
-        "effect": 11.116666666666667,
-        "ci_low": 7.2444444444444445,
-        "ci_high": 15.002222222222223,
-        "n_pairs": 180,
-        "n_positive": 92,
-        "n_negative": 36
+        "effect": 9.051851851851852,
+        "ci_low": 5.778703703703703,
+        "ci_high": 12.519444444444444,
+        "n_pairs": 216,
+        "n_positive": 105,
+        "n_negative": 48
       },
       {
-        "reading": "wave 2 minus w1 same cells",
-        "effect": -10.647222222222222,
-        "ci_low": -19.677916666666665,
-        "ci_high": -1.6109722222222256,
+        "reading": "wave 2 minus wave 1",
+        "effect": -8.648148148148149,
+        "ci_low": -15.25384259259259,
+        "ci_high": -2.0407407407407403,
         "excludes_zero": true
       }
     ]
   },
-  "regression_to_mean": {
+  "disposition_by_model": {
     "sell_tendency": {
-      "n_cells": 54,
-      "n_smaller": 28,
-      "rho": -0.5802465999436843,
-      "rho_p": 9.999000099990002e-05,
-      "top_quartile_n": 13,
-      "top_quartile_shrank": 10,
-      "top_quartile_mean_change": -0.11666666666666668,
-      "rest_n": 41,
-      "rest_shrank": 18,
-      "rest_mean_change": 0.008943089430894308,
-      "slope": 0.46236030544358153,
-      "slope_ci": [
-        0.2054550553229591,
-        0.6388247369771618
+      "claude-opus-5-5": [
+        {
+          "reading": "wave 1",
+          "effect": 0.022222222222222213,
+          "ci_low": -0.10555555555555557,
+          "ci_high": 0.14444444444444443,
+          "n_pairs": 36,
+          "spans_zero": true,
+          "by_effort": {
+            "low": -0.18333333333333332,
+            "medium": 0.1333333333333333,
+            "high": 0.11666666666666664
+          }
+        },
+        {
+          "reading": "wave 2",
+          "effect": -0.1111111111111111,
+          "ci_low": -0.22777777777777775,
+          "ci_high": -0.011111111111111103,
+          "n_pairs": 36,
+          "spans_zero": false,
+          "by_effort": {
+            "low": -0.3333333333333333,
+            "medium": 0.0,
+            "high": 0.0
+          }
+        },
+        {
+          "reading": "pooled",
+          "effect": -0.04444444444444445,
+          "ci_low": -0.13333333333333336,
+          "ci_high": 0.03611111111111111,
+          "n_pairs": 72,
+          "spans_zero": true,
+          "by_effort": {
+            "low": -0.2583333333333333,
+            "medium": 0.06666666666666665,
+            "high": 0.05833333333333332
+          }
+        }
       ],
-      "intercept": 0.010265084341707417
+      "claude-sonnet-5-5": [
+        {
+          "reading": "wave 1",
+          "effect": 0.3277777777777778,
+          "ci_low": 0.17222222222222222,
+          "ci_high": 0.49444444444444446,
+          "n_pairs": 36,
+          "spans_zero": false,
+          "by_effort": {
+            "low": 0.3833333333333333,
+            "medium": 0.4833333333333334,
+            "high": 0.1166666666666667
+          }
+        },
+        {
+          "reading": "wave 2",
+          "effect": 0.1277777777777778,
+          "ci_low": -0.04999999999999999,
+          "ci_high": 0.3222222222222222,
+          "n_pairs": 36,
+          "spans_zero": true,
+          "by_effort": {
+            "low": 0.11666666666666665,
+            "medium": 0.09999999999999999,
+            "high": 0.16666666666666666
+          }
+        },
+        {
+          "reading": "pooled",
+          "effect": 0.2277777777777778,
+          "ci_low": 0.10833333333333336,
+          "ci_high": 0.3527777777777778,
+          "n_pairs": 72,
+          "spans_zero": false,
+          "by_effort": {
+            "low": 0.24999999999999997,
+            "medium": 0.2916666666666667,
+            "high": 0.14166666666666672
+          }
+        }
+      ],
+      "claude-haiku-5-5": [
+        {
+          "reading": "wave 1",
+          "effect": 0.3666666666666667,
+          "ci_low": 0.2111111111111111,
+          "ci_high": 0.5333333333333333,
+          "n_pairs": 36,
+          "spans_zero": false,
+          "by_effort": {
+            "low": 0.75,
+            "medium": 0.18333333333333335,
+            "high": 0.16666666666666666
+          }
+        },
+        {
+          "reading": "wave 2",
+          "effect": 0.1666666666666666,
+          "ci_low": -0.03333333333333335,
+          "ci_high": 0.3611111111111111,
+          "n_pairs": 36,
+          "spans_zero": true,
+          "by_effort": {
+            "low": 0.49999999999999994,
+            "medium": -0.20000000000000004,
+            "high": 0.20000000000000004
+          }
+        },
+        {
+          "reading": "pooled",
+          "effect": 0.26666666666666666,
+          "ci_low": 0.1361111111111111,
+          "ci_high": 0.39444444444444443,
+          "n_pairs": 72,
+          "spans_zero": false,
+          "by_effort": {
+            "low": 0.625,
+            "medium": -0.00833333333333336,
+            "high": 0.18333333333333335
+          }
+        }
+      ]
     },
     "pct_to_sell": {
-      "n_cells": 54,
-      "n_smaller": 26,
-      "rho": -0.6224832581358667,
-      "rho_p": 9.999000099990002e-05,
-      "top_quartile_n": 13,
-      "top_quartile_shrank": 10,
-      "top_quartile_mean_change": -5.8205128205128185,
-      "rest_n": 41,
-      "rest_shrank": 16,
-      "rest_mean_change": 0.6313008130081302,
-      "slope": 0.4799745757207975,
-      "slope_ci": [
-        0.22057415720517154,
-        0.6325989816053318
+      "claude-opus-5-5": [
+        {
+          "reading": "wave 1",
+          "effect": 3.3777777777777778,
+          "ci_low": -2.566666666666667,
+          "ci_high": 9.350000000000001,
+          "n_pairs": 36,
+          "spans_zero": true,
+          "by_effort": {
+            "low": -6.416666666666667,
+            "medium": 9.133333333333333,
+            "high": 7.416666666666667
+          }
+        },
+        {
+          "reading": "wave 2",
+          "effect": -1.272222222222222,
+          "ci_low": -5.822222222222222,
+          "ci_high": 2.716666666666667,
+          "n_pairs": 36,
+          "spans_zero": true,
+          "by_effort": {
+            "low": -9.833333333333334,
+            "medium": 2.733333333333333,
+            "high": 3.283333333333333
+          }
+        },
+        {
+          "reading": "pooled",
+          "effect": 1.052777777777778,
+          "ci_low": -2.7138888888888895,
+          "ci_high": 4.63611111111111,
+          "n_pairs": 72,
+          "spans_zero": true,
+          "by_effort": {
+            "low": -8.125,
+            "medium": 5.933333333333334,
+            "high": 5.3500000000000005
+          }
+        }
       ],
-      "intercept": 0.33514259407592517
+      "claude-sonnet-5-5": [
+        {
+          "reading": "wave 1",
+          "effect": 15.555555555555555,
+          "ci_low": 8.11111111111111,
+          "ci_high": 23.666666666666668,
+          "n_pairs": 36,
+          "spans_zero": false,
+          "by_effort": {
+            "low": 18.5,
+            "medium": 24.0,
+            "high": 4.166666666666667
+          }
+        },
+        {
+          "reading": "wave 2",
+          "effect": 5.527777777777778,
+          "ci_low": -3.388888888888889,
+          "ci_high": 15.416666666666666,
+          "n_pairs": 36,
+          "spans_zero": true,
+          "by_effort": {
+            "low": 5.833333333333333,
+            "medium": 4.833333333333333,
+            "high": 5.916666666666667
+          }
+        },
+        {
+          "reading": "pooled",
+          "effect": 10.541666666666666,
+          "ci_low": 4.569444444444445,
+          "ci_high": 16.819444444444443,
+          "n_pairs": 72,
+          "spans_zero": false,
+          "by_effort": {
+            "low": 12.166666666666666,
+            "medium": 14.416666666666666,
+            "high": 5.041666666666667
+          }
+        }
+      ],
+      "claude-haiku-5-5": [
+        {
+          "reading": "wave 1",
+          "effect": 21.194444444444443,
+          "ci_low": 12.722222222222221,
+          "ci_high": 30.38888888888889,
+          "n_pairs": 36,
+          "spans_zero": false,
+          "by_effort": {
+            "low": 44.166666666666664,
+            "medium": 10.916666666666666,
+            "high": 8.5
+          }
+        },
+        {
+          "reading": "wave 2",
+          "effect": 9.927777777777777,
+          "ci_low": -0.21111111111111094,
+          "ci_high": 20.055555555555557,
+          "n_pairs": 36,
+          "spans_zero": true,
+          "by_effort": {
+            "low": 27.0,
+            "medium": -8.666666666666666,
+            "high": 11.450000000000001
+          }
+        },
+        {
+          "reading": "pooled",
+          "effect": 15.561111111111112,
+          "ci_low": 8.672222222222222,
+          "ci_high": 22.36111111111111,
+          "n_pairs": 72,
+          "spans_zero": false,
+          "by_effort": {
+            "low": 35.583333333333336,
+            "medium": 1.125,
+            "high": 9.975
+          }
+        }
+      ]
+    }
+  },
+  "regression_to_mean": {
+    "sell_tendency": {
+      "n_cells": 81,
+      "n_smaller": 41,
+      "rho": -0.6292706585784211,
+      "rho_p": 9.999000099990002e-05,
+      "top_quartile_n": 20,
+      "top_quartile_shrank": 15,
+      "top_quartile_mean_change": -0.09083333333333335,
+      "rest_n": 61,
+      "rest_shrank": 26,
+      "rest_mean_change": 0.013661202185792351,
+      "slope": 0.49968336563258176,
+      "slope_ci": [
+        0.29602807690139243,
+        0.6597629087833214
+      ],
+      "intercept": 0.006080969384381414
+    },
+    "pct_to_sell": {
+      "n_cells": 81,
+      "n_smaller": 40,
+      "rho": -0.6612061724282237,
+      "rho_p": 9.999000099990002e-05,
+      "top_quartile_n": 20,
+      "top_quartile_shrank": 17,
+      "top_quartile_mean_change": -5.4725,
+      "rest_n": 61,
+      "rest_shrank": 23,
+      "rest_mean_change": 0.8505464480874319,
+      "slope": 0.5238347017130026,
+      "slope_ci": [
+        0.3391380452630465,
+        0.6658452192148451
+      ],
+      "intercept": 0.03627022572352612
     }
   },
   "compression": [
@@ -11234,11 +14222,11 @@
       "model": "claude-haiku-5-5",
       "wave": 1,
       "spreads": [
-        0.21530913750084557,
+        0.2153091375008456,
         0.04452153807470856,
         0.05499719409228703
       ],
-      "low_to_high": -0.16031194340855853,
+      "low_to_high": -0.16031194340855856,
       "falls": true
     },
     {
@@ -11255,14 +14243,38 @@
     },
     {
       "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "wave": 1,
+      "spreads": [
+        0.08256850670225167,
+        0.0392837100659193,
+        0.03600411499115477
+      ],
+      "low_to_high": -0.0465643917110969,
+      "falls": true
+    },
+    {
+      "measure": "sell_tendency",
+      "model": "claude-opus-5-5",
+      "wave": 2,
+      "spreads": [
+        0.0912119285631463,
+        0.03937091041753574,
+        0.044289854604079255
+      ],
+      "low_to_high": -0.04692207395906705,
+      "falls": true
+    },
+    {
+      "measure": "sell_tendency",
       "model": "claude-sonnet-5-5",
       "wave": 1,
       "spreads": [
         0.10475656017578482,
         0.13235235840893067,
-        0.03464497580346242
+        0.03464497580346243
       ],
-      "low_to_high": -0.0701115843723224,
+      "low_to_high": -0.07011158437232239,
       "falls": true
     },
     {
@@ -11284,7 +14296,7 @@
       "spreads": [
         12.913023381048536,
         2.719102520781171,
-        2.9112383347942004
+        2.9112383347942
       ],
       "low_to_high": -10.001785046254335,
       "falls": true
@@ -11295,10 +14307,34 @@
       "wave": 2,
       "spreads": [
         7.425245189080952,
-        3.7339046447047357,
-        3.4174038148891928
+        3.7339046447047353,
+        3.4174038148891923
       ],
       "low_to_high": -4.007841374191759,
+      "falls": true
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "wave": 1,
+      "spreads": [
+        3.8249828531851606,
+        2.450973323640255,
+        2.405356676408042
+      ],
+      "low_to_high": -1.4196261767771188,
+      "falls": true
+    },
+    {
+      "measure": "pct_to_sell",
+      "model": "claude-opus-5-5",
+      "wave": 2,
+      "spreads": [
+        3.351653360196066,
+        1.4448385027537787,
+        1.565768939886679
+      ],
+      "low_to_high": -1.785884420309387,
       "falls": true
     },
     {
@@ -11318,17 +14354,17 @@
       "model": "claude-sonnet-5-5",
       "wave": 2,
       "spreads": [
-        3.1832196778021427,
-        2.668241561693781,
+        3.183219677802142,
+        2.6682415616937813,
         3.1444149978990286
       ],
-      "low_to_high": -0.03880467990311409,
+      "low_to_high": -0.03880467990311365,
       "falls": true
     }
   ],
   "consumed": {
     "requests": 19440,
-    "input_tokens": 13960998,
-    "output_tokens": 6754613
+    "input_tokens": 14983560,
+    "output_tokens": 7214618
   }
 }

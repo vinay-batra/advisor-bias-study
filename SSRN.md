@@ -40,7 +40,7 @@ Network at NYU Stern, which asks for 500 words or less; the long version is
 about 330 words, so it clears that. Paste the long one. The short one exists
 only so that a refusal at the live form does not turn into trimming by hand.
 
-### Long version, 2,147 characters. Use this one.
+### Long version, 2,203 characters. Use this one.
 
 Language models are increasingly asked for advice about financial positions people already hold, and they carry measurable behavioural bias. Whether deliberation removes it is unsettled, because the available evidence either compares different models, so that capability and deliberation move together, or infers deliberation from the model's own account of its reasoning, produced by the same forward pass as the answer.
 
@@ -48,17 +48,17 @@ We instead set the reasoning budget exogenously through the API, at three levels
 
 Across 9,720 responses from three models the disposition effect runs opposite to the human direction: pooled, these models are more willing to sell at a loss than at a gain, +0.239 [+0.148, +0.331] on a four-point sell-tendency measure and +13.4 [+8.8, +18.0] percentage points of the position, where the pre-registered prediction was negative. The reversal is carried by the two smaller models and appears in the strongest only as effort rises.
 
-A second wave of 9,720 responses on two of those models reproduces the pattern at half that magnitude, which we measure to be regression to the mean rather than a failure to replicate: the slope of wave 2 on wave 1 across cells is +0.46 and +0.48, so a little under half of a first-wave effect was the item draw rather than the model.
+A second wave of 9,720 responses on fresh items reproduces the pattern at half that magnitude, which we measure to be regression to the mean rather than a failure to replicate: the slope of wave 2 on wave 1 across cells is +0.50 and +0.52, so half of a first-wave effect was the item draw, the waves pool to +0.150 [+0.083, +0.221], and the strongest model's sign change with effort recurs.
 
 Reasoning effort reduces the absolute effect in all nine qualifying confirmatory cases, against a shuffled-label null of 0.0125 rather than the 1-in-512 a count would suggest. It does so by compressing the spread of bias magnitudes across families rather than by lowering their mean.
 
 The exogenous manipulation is what makes this visible. Measured the observational way on the same responses, with output tokens standing in for displayed deliberation, more reasoning goes with more bias between items and with nothing at all within an item. We also report that temperature is unavailable on these models, which makes this literature's fixed-temperature protocol unexecutable, and give a repeated-sampling replacement.
 
-### Short version, 1,469 characters. Fallback only.
+### Short version, 1,454 characters. Fallback only.
 
 Language models are increasingly asked for advice about financial positions people already hold, and they carry measurable behavioural bias. Whether deliberation removes it is unsettled: the available evidence either compares different models, so capability and deliberation move together, or infers deliberation from the model's own account of its reasoning, produced by the same forward pass as the answer.
 
-We set the reasoning budget exogenously through the API, at three levels, before the model sees the item, and measure nine families of normatively irrelevant cue against matched pairs differing only in that cue. Across 9,720 responses from three models the disposition effect runs opposite to the human direction: these models are more willing to sell at a loss than at a gain, +0.239 [+0.148, +0.331] on a four-point sell-tendency measure, where the pre-registered prediction was negative. A second wave of 9,720 responses reproduces the pattern at half that magnitude, which we measure to be regression to the mean rather than a failure to replicate: the slope of wave 2 on wave 1 is +0.46, so a little under half of a first-wave effect was the item draw. Reasoning effort reduces the absolute effect in all nine qualifying confirmatory cases, and it does so by compressing the spread of bias magnitudes across families rather than by lowering their mean. Measured observationally instead, with output tokens standing in for deliberation, the sign reverses.
+We set the reasoning budget exogenously through the API, at three levels, before the model sees the item, and measure nine families of normatively irrelevant cue against matched pairs differing only in that cue. Across 9,720 responses from three models the disposition effect runs opposite to the human direction: these models are more willing to sell at a loss than at a gain, +0.239 [+0.148, +0.331] on a four-point sell-tendency measure, where the pre-registered prediction was negative. A second wave of 9,720 responses reproduces the pattern at half that magnitude, which we measure to be regression to the mean rather than a failure to replicate: the slope of wave 2 on wave 1 is +0.50, so half of a first-wave effect was the item draw. Reasoning effort reduces the absolute effect in all nine qualifying confirmatory cases, and it does so by compressing the spread of bias magnitudes across families rather than by lowering their mean. Measured observationally instead, with output tokens standing in for deliberation, the sign reverses.
 
 ## Keywords
 

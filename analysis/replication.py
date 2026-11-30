@@ -696,6 +696,50 @@ def main():
                                 ci_low=d_lo, ci_high=d_hi,
                                 excludes_zero=not (d_lo <= 0 <= d_hi)))
 
+    # The same aggregate split by model. The pooled figure above hides that
+    # wave 1's Opus spans zero on both measures (its sign changes with
+    # effort, appendix "The pooled disposition figure, by model"), and the
+    # Opus wave 2 recollection under Amendment 7 is the only data that
+    # speaks to it. Built exactly as the pooled rows are: every disposition
+    # pair diff of the model, over all three efforts, the registered
+    # bootstrap. The wave 1 rows reproduce analysis/aggregate.py.
+    print()
+    print("=" * 78)
+    print("The same aggregate by model: disposition pooled over effort")
+    print("=" * 78)
+    print("Not a registered quantity. Wave 1 rows reproduce aggregate.py.")
+    by_model = {}
+    for mname in MEASURES:
+        print(f"\n  {mname}")
+        by_model[mname] = {}
+        for model in config.MODELS:
+            def pullm(src, effort=None):
+                return [d for k, ds in src.items()
+                        if k[0] == mname and k[3] == "disposition"
+                        and k[1] == model
+                        and (effort is None or k[2] == effort)
+                        for d in ds]
+            rows_m = []
+            for label, src in (("wave 1", per_wave[1]),
+                               ("wave 2", per_wave[2]),
+                               ("pooled", pooled)):
+                ds = pullm(src)
+                if not ds:
+                    continue
+                lo, hi = bootstrap_ci(ds)
+                eff = snap(mean(ds))
+                by_eff = {e: snap(mean(pullm(src, e))) for e in config.EFFORTS
+                          if pullm(src, e)}
+                spans = lo <= 0 <= hi
+                print(f"    {model.replace('claude-', ''):<11} {label:<7} "
+                      f"{eff:+8.3f} [{lo:+8.3f}, {hi:+8.3f}]  {len(ds):>3} "
+                      f"pairs{'  spans zero' if spans else ''}   by effort "
+                      + "  ".join(f"{e} {v:+.3f}" for e, v in by_eff.items()))
+                rows_m.append(dict(reading=label, effect=eff, ci_low=lo,
+                                   ci_high=hi, n_pairs=len(ds),
+                                   spans_zero=spans, by_effort=by_eff))
+            by_model[mname][model] = rows_m
+
     # The four cells that survive Holm anywhere in wave 1 are the paper's
     # strongest claims, so they are printed individually rather than counted.
     print()
@@ -747,6 +791,7 @@ def main():
                readings={str(k): v for k, v in readings.items()},
                agreement=agree, summary=summary, power=gain,
                disposition_aggregate=head,
+               disposition_by_model=by_model,
                regression_to_mean=rtm, compression=spreads,
                consumed=spent)
     with open(OUT_JSON, "w") as f:

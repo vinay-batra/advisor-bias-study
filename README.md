@@ -220,68 +220,66 @@ before any Opus wave 2 effect was computed and keyed on coverage alone,
 excludes those three cells whole. The partial rows stay in
 `data/responses_wave2.jsonl` so the exclusion can be checked.
 
-**The pattern replicates.** Per-cell effects correlate $+0.467$ and $+0.484$
-across the 54 cells both waves carry, permutation $p$ of 0.0009 and 0.0005.
-Only 2 of 54 cells differ between waves by more than the pairs explain, 3.7%
-against the roughly 5% a true replication would produce.
-Wave 2's interval covers wave 1's point estimate in 41 and 43 of 54 cells,
-and of wave 1's cells with an interval clear of zero, 6 of 7 and 8 of 9 keep
-their sign.
+**The Opus cells were collected again in full (Amendment 7 and its addendum).**
+`scripts/resubmit_opus_wave2.py` moved the failed rows to
+`data/responses_wave2_opus_superseded.jsonl`, which no analysis reads, and
+resubmitted the three cells: `low` and `medium` on 2026-11-28, `high` on
+2026-11-30 (the first run stopped before it; `--resume` submitted it). All
+3,240 came back, 1,080 of 1,080 per effort, so wave 2 now covers all 81 cells.
+The Opus wave 2 responses are 32 to 34 days younger than the Haiku and Sonnet
+ones, a confound for Opus alone that the paper states. Everything below is
+over all 81 cells; the 54-cell figures it replaces are in git history.
+
+**The pattern replicates.** Per-cell effects correlate $+0.498$ and $+0.572$
+across the 81 cells, permutation $p$ 0.0001 on both. 5 of 81 and 3 of 81
+cells differ between waves by more than the pairs explain (6.2% and 3.7%,
+against about 5% for a true replication). Wave 2's interval covers wave 1's
+point estimate in 61 and 67 of 81, and of wave 1's cells clear of zero, 9 of
+10 and 21 of 22 keep their sign.
 
 **Significance does not replicate, and could not have.** Wave 2 alone clears
-zero in 4 of 54 cells on each measure and nothing survives Holm, because it
-is the same size as wave 1 with the same permutation floor at twelve pairs.
+zero in 9 and 18 of 81 cells and one survives Holm (Opus `high` mental
+accounting), because it is the same size as wave 1 with the same floor.
 
 **The magnitudes attenuate, and the reason is measurable.** The disposition
-aggregate on the same cells falls from $+0.347$ to $+0.147$ and from
-$+18.375$ to $+7.728$, differences of $-0.200$ [$-0.375$, $-0.022$] and
-$-10.647$ [$-19.678$, $-1.611$], both excluding zero. That is **regression to
-the mean, not a failure to replicate**, and the second wave measures it
-rather than bracketing it:
+aggregate falls from $+0.239$ to $+0.061$ $[-0.037, +0.163]$ and from
+$+13.376$ to $+4.728$ $[+0.002, +9.746]$, differences $-0.178$
+$[-0.311, -0.044]$ and $-8.648$ $[-15.254, -2.041]$. Regression to the mean,
+not a failure to replicate:
 
-- Design-wide there is no attenuation at all. 28 of 54 cells came back
-  smaller on the categorical measure and 26 of 54 on the continuous one,
-  against 27 expected under no attenuation whatsoever.
-- Conditioning on size finds all of it. `rho(wave 1 magnitude, change in
-  magnitude)` is $-0.580$ and $-0.622$, permutation $p$ 0.0001 on both.
-- The top quartile by wave 1 magnitude shrank in 10 of 13 cells, mean change
-  $-0.117$ and $-5.821$. The other three quartiles moved $+0.009$ and
-  $+0.631$, which is nothing.
-- **The compression result does not survive wave 2 in Sonnet.** Haiku's fall
-  from `low` to `high` goes $-0.160$ to $-0.085$ categorically and $-10.002$
-  to $-4.008$ continuously, so it halves like everything else. Sonnet's
-  categorical spread *rises* ($+0.020$ against a wave 1 fall of $-0.070$) and
-  its continuous fall is $-0.039$ on spreads near 3, which is nothing. The
-  script counts "3 of 4 falls"; the paper declines that count and says so.
-  Opus, whose compression was already the most fragile, is not covered.
-- All of it in one number: the slope of wave 2 on wave 1 across the 54 cells
-  is $+0.462$ [$+0.205$, $+0.639$] and $+0.480$ [$+0.221$, $+0.633$], so the
-  share of a wave 1 effect that was signal rather than a favourable item draw
-  is a little under a half, and both intervals exclude a slope of 1 (wave 1
-  told the truth) and a slope of 0 (wave 1 was noise). `figures/fig7_replication.pdf`
-  is that fit against the identity line.
+- Design-wide there is none: 41 and 40 of 81 cells came back smaller,
+  against 40 under no attenuation.
+- Conditioning on size finds all of it: `rho(wave 1 magnitude, change)` is
+  $-0.629$ and $-0.661$, permutation $p$ 0.0001. The top quartile shrank in
+  15 and 17 of 20 cells (mean change $-0.091$ and $-5.473$); the rest moved
+  $+0.014$ and $+0.851$.
+- The compression of the family spread falls out of sample in Haiku (halved)
+  and Opus ($-0.047$ both waves; $-1.786$ against $-1.420$) and not in Sonnet.
+- All of it in one number: the slope of wave 2 on wave 1 across 81 cells is
+  $+0.500$ [$+0.296$, $+0.660$] and $+0.524$ [$+0.339$, $+0.666$] (was
+  $+0.462$ and $+0.480$ over 54). Both exclude 1 and 0: half of a wave 1
+  effect was signal.
 
-This is what `analysis/robustness.py` could only bracket from inside one
-wave, because the sampling error it wants to subtract is estimated from the
-same twelve pairs that carry the effect.
+**What doubling the pairs bought.** Reachable cells rose 33 to 50 and 64 to
+72 of 81; study-wide Holm survivors rose 1 to 3 and 3 to 12. Eleven of the
+twelve continuous survivors are Opus: its effects are small and consistent,
+so at twelve pairs the permutation floor held them back. Haiku and Sonnet
+moved by one cell. The resolution limit is the number twelve for Opus and the
+design's size for the other two.
 
-**What doubling the pairs bought, exactly.** Cells where a $p$ below 0.05 is
-attainable at all rose from 33 to 42 of 81 on the categorical measure and
-from 64 to 72 on the continuous one. Cells surviving study-wide Holm
-correction rose from one to two on the first and stayed at three on the
-second. The resolution limit is not the number twelve; it is the size of the
-design.
+**Opus and the disposition effect, the question the recollection was bought
+for.** Pooled over effort Opus still spans zero: $-0.044$ $[-0.133, +0.036]$
+and $+1.053$ $[-2.714, +4.636]$ over both waves. The reason replicates: Opus
+is negative (the human direction) at `low` in both waves and positive above
+it; the pooled `low` cell, $-0.258$ $[-0.450, -0.075]$ and $-8.125$
+$[-16.083, -0.083]$, clears zero without surviving Holm. Haiku and Sonnet
+keep the reversal pooled. The abstract's pooled figure is now $+0.150$
+[$+0.083$, $+0.221$] over both waves (was $+0.202$).
 
-**Both directions hold.** The abstract's disposition reversal is $+0.202$
-[$+0.126$, $+0.278$] pooled over both waves against $+0.239$ in wave 1
-alone, and the compression of the family spread still falls in 3 of the 4
-model-by-measure combinations wave 2 covers.
-
-**What it cannot settle.** Opus is absent, so the disposition sign-change
-defect, that Opus spans zero because its sign flips with effort, stands
-where wave 1 left it. And the two measures are two readings of one answer,
+**What it cannot settle.** The two measures are two readings of one answer,
 not two independent tests, so the attenuation is one finding whose intervals
-exclude zero narrowly.
+exclude zero narrowly; and the Opus cross-wave comparison carries the
+collection gap.
 
 ## Building the paper
 

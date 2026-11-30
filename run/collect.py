@@ -92,7 +92,9 @@ def main():
     while True:
         pending = []
         for cell, info in state.items():
-            if info.get("collected"):
+            # Keys starting with an underscore are provenance, not batches:
+            # `_superseded` holds the dead Opus wave 2 batch ids (Amendment 7).
+            if cell.startswith("_") or info.get("collected"):
                 continue
             batch = cli.messages.batches.retrieve(info["batch_id"])
             if batch.processing_status != "ended":
