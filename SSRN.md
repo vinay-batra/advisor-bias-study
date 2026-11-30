@@ -36,6 +36,14 @@ at hq.ssrn.com/revision.cfm?abstract_id=7691604 (My Papers, Revise):
 His alone: confirm CC-BY and press **Confirm Revision**. The form shows no
 Terms checkbox; if a terms step follows Confirm, that is his too.
 
+**Nov 29 22:29 ET: his Confirm Revision failed twice** with "Something went
+wrong saving your revision." (HTTP 500 from SSRN's API, server side). My
+Papers still showed 7691604 APPROVED with nothing In Process and no SSRN
+email arrived; the abstract and date had partly saved. The form was refilled
+at 22:35 ET (stored PDF removed, main.pdf re-uploaded, CC-BY selected) and
+left at Confirm Revision for him again. If it 500s again: retry later once,
+then SSRN support (https://www.elsevier.support/ssrn/contact), abstract 7691604.
+
 ## What SSRN is, in one paragraph
 
 Not a journal. It is a preprint repository: it hosts the paper, gives it a
