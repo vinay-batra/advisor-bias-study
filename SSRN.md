@@ -15,20 +15,26 @@ What changed: the three Opus wave 2 cells were collected again in full
 (Amendment 7 and its addendum), so the replication now covers all three
 models. Commit 10337a6.
 
-Steps, in his own signed-in Chrome (SSRN had signed out on 29 Nov, so the
-first one is his):
+Done on 29 Nov 2026 at about 22:25 ET, in his signed-in Chrome, on the form
+at hq.ssrn.com/revision.cfm?abstract_id=7691604 (My Papers, Revise):
 
-1. Sign in at hq.ssrn.com.
-2. My Papers, the row for abstract 7691604, then Edit or Revise.
-3. Replace the PDF with `paper/main.pdf` (the named reading build, 42
-   pages). Never `main_acl.pdf`.
-4. Abstract: paste the long version below, which now carries the new
-   second-wave sentence, plus the AI-disclosure paragraph as before.
-5. Date written: 30/11/2026 (was 27/10/2026), so the page says which
-   version it is.
-6. Everything else stays: title, keywords, JEL codes, classifications,
-   author, the three Research Integrity statements, CC BY.
-7. His alone: tick the Terms box, confirm the license, press Submit.
+1. PDF: the old 7691604.pdf removed, `paper/main.pdf` uploaded (359 KB,
+   "File Upload complete"). Not `main_acl.pdf`.
+2. Abstract: the live SSRN abstract is the paper's own one-paragraph
+   abstract plus the AI-disclosure paragraph, not the long version below,
+   so two sentences were edited in place to match the revised PDF: the
+   second-wave sentence (+0.50 and +0.52, half, pool to +0.150 [+0.083,
+   +0.221], the strongest model's sign change recurs) and the compression
+   sentence (halves it in the weakest, repeats it in the strongest, loses it
+   in the third). The rest is unchanged.
+3. Date paper was written: 29/11/2026 (the form refuses a future date).
+4. Title, the 10 keywords, the 5 JEL codes, English: carried over unchanged.
+   The optional published-version DOI box stays empty, as before.
+5. License: Attribution CC-BY is already selected (carried over; the more
+   restrictive options are greyed out).
+
+His alone: confirm CC-BY and press **Confirm Revision**. The form shows no
+Terms checkbox; if a terms step follows Confirm, that is his too.
 
 ## What SSRN is, in one paragraph
 
