@@ -4,6 +4,32 @@ Everything the SSRN submission form asks for, written out to paste. Posting
 itself needs your own account, so this file stops at the point where only
 you can act.
 
+## Revision 1, 30 November 2026: the three-model replication
+
+The paper is public (abstract 7691604, DOI 10.2139/ssrn.7691604, CC BY). A
+revision keeps the same URL and DOI. Revise it **before about 4 December
+2026**, when the stricter reading of the ACL 2027 preprint rule starts the
+blackout, and allow for SSRN re-reviewing the revision before it shows.
+
+What changed: the three Opus wave 2 cells were collected again in full
+(Amendment 7 and its addendum), so the replication now covers all three
+models. Commit 10337a6.
+
+Steps, in his own signed-in Chrome (SSRN had signed out on 29 Nov, so the
+first one is his):
+
+1. Sign in at hq.ssrn.com.
+2. My Papers, the row for abstract 7691604, then Edit or Revise.
+3. Replace the PDF with `paper/main.pdf` (the named reading build, 42
+   pages). Never `main_acl.pdf`.
+4. Abstract: paste the long version below, which now carries the new
+   second-wave sentence, plus the AI-disclosure paragraph as before.
+5. Date written: 30/11/2026 (was 27/10/2026), so the page says which
+   version it is.
+6. Everything else stays: title, keywords, JEL codes, classifications,
+   author, the three Research Integrity statements, CC BY.
+7. His alone: tick the Terms box, confirm the license, press Submit.
+
 ## What SSRN is, in one paragraph
 
 Not a journal. It is a preprint repository: it hosts the paper, gives it a
