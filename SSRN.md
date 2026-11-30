@@ -44,6 +44,17 @@ at 22:35 ET (stored PDF removed, main.pdf re-uploaded, CC-BY selected) and
 left at Confirm Revision for him again. If it 500s again: retry later once,
 then SSRN support (https://www.elsevier.support/ssrn/contact), abstract 7691604.
 
+**22:37 ET: failed a third time, same 500. Diagnosis: SSRN's side.** Confirm
+Revision sends one PATCH (touched fields only) to
+api.ssrn.com/papers/v1/papers/7691604. A read of that record afterwards shows
+the server already stored the new abstract, paperDate 2026-11-29 and the new
+PDF (pageCount 42; the Nov 11 PDF had 41), license CC-BY, authors, keywords
+and JEL intact; the 500 comes after the fields are written, when the revision
+should be registered (nothing In Process, no email). Ruled out: the PDF (PDF
+1.5, 360 KB, all fonts embedded, no encryption, forms or JavaScript), the
+login token (valid), a stale form, the field contents. A support message
+(no em dashes) is drafted for him to send.
+
 ## What SSRN is, in one paragraph
 
 Not a journal. It is a preprint repository: it hosts the paper, gives it a
