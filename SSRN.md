@@ -55,6 +55,11 @@ should be registered (nothing In Process, no email). Ruled out: the PDF (PDF
 login token (valid), a stale form, the field contents. A support message
 (no em dashes) is drafted for him to send.
 
+**Nov 30 08:11 ET: fourth 500**, after he signed in fresh and the form was
+refilled. The PATCH body was abstract, paperDate and fileName only; the reply
+is the generic {"status":500,"error":"Internal Server Error"}. SSRN shows a
+maintenance banner (email alerts service unavailable). Next step is support.
+
 ## What SSRN is, in one paragraph
 
 Not a journal. It is a preprint repository: it hosts the paper, gives it a
