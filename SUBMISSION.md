@@ -1,5 +1,42 @@
 # Where this paper can actually go
 
+## Update 2026-12-01: three things decide whether ARR January 2027 is possible
+
+Checked on the official pages (aclrollingreview.org/cfp, /authors,
+/qualifications, 2027.aclweb.org, openreview.net/legal). Full notes with
+quotes are outside the repo, in the session notes for Dec 1.
+
+- **Deadline confirmed:** Monday 4 January 2027, 11:59 pm UTC-12, for ACL 2027
+  (Kyoto, 20 to 22 August 2027). Commitment date still TBA. All author
+  OpenReview profiles must be complete within a week after the deadline.
+- **Preprint: fine.** ARR has had no anonymity period since 2024. The SSRN
+  posting (17 Nov, revised 1 Dec 2026) breaks nothing, but it must be
+  declared on the form, and the "no non-anonymous preprint" option is gone.
+  The "month before submission" conflict below is resolved: that rule only
+  applied to deadlines before 12 January 2024.
+- **Blocker 1, age.** OpenReview's privacy policy (updated 5 Nov 2026) says
+  use "is intended for adults at least eighteen (18) years of age", and its
+  terms require "legal age to form a binding contract". Every author needs an
+  OpenReview profile with ORCID. No parental route is published. Ask
+  OpenReview support before anything else.
+- **Blocker 2, service contributor.** From the October 2026 cycle a paper is
+  only guaranteed review if it brings a qualified service contributor (a PhD
+  with 2 papers in major CL venues, or a doctoral student with 3). He cannot
+  be one. A qualified non-author who knows the paper can be nominated and
+  must register within 48 hours of the deadline. Without one the paper goes
+  into a lottery, and a paper not drawn is desk rejected.
+- **Done in the repo:** `\repourl` in the submission build now points at the
+  anonymised archive uploaded as supplementary material, built and scanned by
+  `scripts/make_anon_archive.py` (the archive reproduces the committed
+  outputs byte for byte). The camera-ready keeps the real repository URL,
+  which stays private until he says otherwise. The Ethics Statement now
+  splits what the AI assistant did from what the author did; checklist
+  answers are drafted in `paper/ARR_CHECKLIST.md`. Acknowledgments are left
+  out of the review build, as ACL asks.
+
+The sections below are the October record and are kept as written.
+
+
 Checked 2026-10-26. Verify every date before acting on it; conference pages
 move and I am quoting them, not reading your calendar.
 

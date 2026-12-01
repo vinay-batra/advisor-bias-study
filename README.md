@@ -342,6 +342,19 @@ generated from `data/items.jsonl`: it prints one matched pair in full from
 each family and the manipulated cue in all 108, so a reader can check that
 no pair differs in anything but its cue.
 
-The repository has no git remote, so the paper's reproducibility section
-prints a visible placeholder rather than a URL that does not resolve. It is
-a single macro, `\repourl`, set once at the top of `main.tex`.
+The paper's reproducibility section points at this code through one macro,
+`\repourl`, set in `paper/shared.tex`. For blind review the code goes out as
+an anonymised archive built by `scripts/make_anon_archive.py`, which takes
+the tracked files at HEAD, leaves out git history and anything that names
+the author, and refuses to finish if any identifying string survives. The
+archive reruns cleanly: `battery/build.py`, `analysis/analyze.py`,
+`analysis/aggregate.py` and `analysis/replication.py` reproduce the committed
+outputs byte for byte from it.
+
+## How this code was written
+
+The code in this repository was written with an AI coding assistant (Claude,
+the model family the study measures), under the author's direction. The
+paper's Ethics Statement says what the assistant did and what the author
+did. No response in `data/` passed through the assistant: every one came
+from the batch API under the seeds and identifiers the paper records.
