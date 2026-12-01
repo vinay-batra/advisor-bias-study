@@ -52,6 +52,9 @@ def identifying_tokens():
     stripped = re.sub(r"\\[a-zA-Z]+|[{}\\]", " ", stripped)
     for word in re.findall(r"[A-Za-z][A-Za-z'-]{3,}", stripped):
         toks.add(word.lower())
+    # The anonymised archive sets the author block to "Anonymous", which
+    # the ACL review header also prints; it identifies no one.
+    toks.discard("anonymous")
     if not toks:
         raise SystemExit("anonaudit: parsed no identifying tokens; check the "
                          "\\author block in shared.tex")

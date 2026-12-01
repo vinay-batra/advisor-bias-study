@@ -46,6 +46,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 NAME = "advisor-bias-study-anon"
 ZIP = DIST / f"{NAME}.zip"
+HEADFILE = DIST / f"{NAME}.head"
 
 # Files that identify the author by design, or that a reviewer cannot use.
 EXCLUDE = {
@@ -223,11 +224,16 @@ def main():
     args = ap.parse_args()
     if not args.check:
         files = build()
+        HEADFILE.write_text(git("rev-parse", "HEAD"))
         print(f"wrote {ZIP.relative_to(ROOT)}: {len(files) + 1} files, "
               f"{ZIP.stat().st_size / 1e6:.1f} MB, from HEAD "
               f"{git('rev-parse', '--short', 'HEAD').strip()}")
     if not ZIP.exists():
         raise SystemExit("make_anon_archive: no archive to check")
+    built = HEADFILE.read_text().strip() if HEADFILE.exists() else ""
+    if built != git("rev-parse", "HEAD").strip():
+        print("make_anon_archive: WARNING, the archive was not built from "
+              "the current HEAD; rebuild it before uploading.")
     toks = identifying_tokens()
     hits = scan(ZIP, toks)
     if hits:
