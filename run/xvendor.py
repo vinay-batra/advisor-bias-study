@@ -170,11 +170,16 @@ def measured_output_tokens():
     with open(path) as f:
         for line in f:
             r = json.loads(line)
-            if r.get("output_tokens") is None:
+            out = r.get("output_tokens")
+            if r.get("status") == "truncated":
+                # A truncated answer used its whole limit; leaving it out
+                # would drop exactly the longest answers from the mean.
+                out = X.MAX_OUTPUT_TOKENS[r["vendor"]]
+            if out is None:
                 continue
             k = (r["model"], r["effort"])
             s, n = acc.get(k, (0, 0))
-            acc[k] = (s + r["output_tokens"], n + 1)
+            acc[k] = (s + out, n + 1)
     return {k: s / n for k, (s, n) in acc.items() if n}
 
 
@@ -413,6 +418,9 @@ def gate(args, cells):
     rows, total, worst = estimate(cells)
     print_estimate(rows, total, worst)
     cap = min(args.max_usd, X.HARD_CAP_USD)
+    if not args.pilot and not measured_output_tokens():
+        problems.append("no pilot measured yet: run submit --pilot first, "
+                        "so the cap is checked against real token use")
     if total > cap:
         problems.append(f"estimate ${total:.2f} is over the cap ${cap:.2f}")
     from dotenv import load_dotenv
@@ -547,7 +555,10 @@ def cmd_collect(args):
                           + "\n")
                 done.add(cid)
                 n += 1
-        missing = info["n_requests"] - n
+        with open(out_path) as f:
+            have = sum(1 for x in f if json.loads(x)["custom_id"]
+                       in {l.get("custom_id") or l.get("key") for l in lines})
+        missing = info["n_requests"] - have
         info.update(collected=True, final_status=status, rows=n)
         save_state(state)
         print(f"collected {name}: {n:,} rows ({status})"

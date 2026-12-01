@@ -91,6 +91,10 @@ ASSUMED_OUTPUT_TOKENS = {"low": 500, "medium": 1500, "high": 4000}
 ASSUMED_INPUT_TOKENS = 800
 
 # The whole arm may not be estimated above this, whatever --max-usd says.
+# It caps the ESTIMATE, not the bill: a model that reasons to its output limit
+# on every answer could cost several times more (the plan prints that
+# ceiling). The full run therefore needs a measured pilot first, and the
+# OpenAI and Google billing consoles should carry their own spend limits.
 HARD_CAP_USD = 100.0
 
 # The pilot: the first PILOT_PAIRS matched pairs of the first family, one
