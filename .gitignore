@@ -16,3 +16,4 @@ paper/*.xdv
 
 # macOS
 .DS_Store
+dist/

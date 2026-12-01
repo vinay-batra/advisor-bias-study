@@ -908,7 +908,7 @@ failure of coherence rather than of bias whose fix was more effort.
 
 \ifsubmission\else\input{sec_limitations}\input{sec_ethics}\fi
 
-\paragraph{Reproducibility.} Prompts, generator seed, raw responses and analysis code are available at
+\paragraph{Reproducibility.} Prompts, generator seed, raw responses and analysis code are available
 \repourl. The pre-registration was committed before the first API call and
 amended eight times, four of them after results had been read;
 Appendix~\ref{app:repro} dates every amendment and names the deterministic
@@ -925,7 +925,9 @@ script behind each number here.
 % the references. Both sit after \label{xbodyend}, so neither counts
 % against the page limit.
 \ifsubmission\input{sec_limitations}\input{sec_ethics}\fi
-\input{sec_ack}
+% ACL asks for no acknowledgments in a review copy; the Ethics Statement
+% carries the AI-assistance disclosure in both builds.
+\ifsubmission\else\input{sec_ack}\fi
 
 \ifsubmission\else\bibliographystyle{plainnat}\fi
 \bibliography{refs}

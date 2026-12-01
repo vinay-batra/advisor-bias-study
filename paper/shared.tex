@@ -19,19 +19,18 @@
 % document class, geometry and bibliography style; everything below is the
 % same paper, so it lives here rather than in two places that can drift.
 
-% The one place the repository URL is set. There is no remote yet, so both
-% values are deliberately visible placeholders rather than plausible-looking
-% URLs: a reproducibility claim that points at nothing is worse than no
-% claim. They differ by build on purpose. A repository on a personal account
-% identifies the author as surely as a byline, and [review] does not touch
-% the body, so the submission needs an anonymising mirror
-% (anonymous.4open.science, or the venue's own supplementary upload) while the
-% reading copy can carry the real one. anonaudit.py fails the build if a code
-% host reaches the submission PDF, which is the one way this goes wrong at
-% four in the morning.
+% The one place the repository URL is set, and it differs by build on
+% purpose. A repository on a personal account identifies the author as surely
+% as a byline, and [review] does not touch the body. The submission build
+% therefore points at the anonymised archive that goes up with the paper as
+% supplementary material, built by scripts/make_anon_archive.py and checked
+% there for every identifying string. The reading and camera-ready builds
+% point at the real repository, which stays private until the author decides
+% to publish it. anonaudit.py fails the build if a code host reaches the
+% submission PDF, which is the one way this goes wrong at four in the morning.
 \newcommand{\repourl}{\ifsubmission%
-[anonymised archive URL to be added]\else%
-\url{https://github.com/vinay-batra/advisor-bias-study}\fi}
+in the anonymised archive submitted as supplementary material\else%
+at \url{https://github.com/vinay-batra/advisor-bias-study}\fi}
 
 % Long schema field names set in \texttt do not hyphenate, so a single one
 % can push a line past the margin. \us allows a break after an underscore
