@@ -98,9 +98,11 @@ def anonymise_shared(text):
     if n != 1:
         raise SystemExit("make_anon_archive: could not find the \\author "
                          "block in paper/shared.tex")
-    text, n = re.subn(r"\\else%\nat \\url\{[^}]*\}\\fi\}",
+    # The reading build's branch is the innermost \else, closed by one \fi
+    # per nested conditional (\ifsubmission, then \ifjournal).
+    text, n = re.subn(r"\\else%\nat \\url\{[^}]*\}((?:\\fi)+)\}",
                       r"\\else%\nin the anonymised archive submitted as "
-                      r"supplementary material\\fi}", text)
+                      r"supplementary material\1}", text)
     if n != 1:
         raise SystemExit("make_anon_archive: could not find the reading "
                          "build repository URL in paper/shared.tex")
