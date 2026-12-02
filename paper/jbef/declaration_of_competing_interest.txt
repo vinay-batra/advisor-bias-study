@@ -1,0 +1,11 @@
+Declaration of competing interest
+
+Manuscript: Does Deliberation Debias? Exogenous Reasoning Effort and Behavioural Finance Bias in Large Language Model Portfolio Advisors
+
+The author declares the following financial interests or personal relationships which may be considered as potential competing interests:
+
+The author declares no financial relationship with the vendor whose models are studied; API credit was bought at list price. The author builds consumer software, including an AI portfolio analytics product, through a studio he owns; that product plays no part in this study. The study was carried out with an AI assistant from the model family it measures, which the manuscript's Ethics Statement and AI declaration treat as a conflict and answer with an audit trail.
+
+Funding: this research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors. The API credit was paid for by the author.
+
+Vinay Batra

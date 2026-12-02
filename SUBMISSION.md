@@ -9,7 +9,7 @@ Ethics (Springer). One journal at a time.
 Built and checked (`cd paper && make jbef`, add `VENVPY=python3` if there is
 no .venv):
 - `paper/main_jbef.pdf`: anonymised manuscript, elsarticle review layout,
-  12pt, line numbers, Elsevier author-year references, a 200-word abstract
+  12pt, line numbers, Elsevier author-year references, a 186-word abstract (limit 200)
   with keywords and JEL codes (G41, G11, D91, C90, O33), and the generative
   AI declaration and data availability statement before the references.
   Passes the reference, overfull, numaudit and anonymity gates.
@@ -27,13 +27,12 @@ His steps, in order:
    (`paper/sec_jbef_declarations.tex`) and CRediT line. Confirm the
    author-role sentences are true.
 2. Read the 229 reason labels (2 to 3 hours).
-3. Open the JBEF guide for authors in his own browser (it refused automated
-   reads): confirm the abstract limit, single or double anonymised review,
-   and whether there is a submission fee. Pay nothing without checking.
-4. Create the Elsevier Editorial Manager account and submit himself:
-   manuscript PDF plus source, title page, highlights, cover letter, the
-   archive as supplementary material. The licence form may need a parent's
-   signature.
+3. Submission fee: 140 USD (132 EUR), paid during submission (journal guide,
+   via search snippet Dec 1). Review model still unconfirmed.
+4. Follow `paper/jbef/SUBMIT_STEPS.md` screen by screen, uploading the files
+   `scripts/make_jbef_bundle.py` collects in `dist/jbef-submission/`. His
+   alone: the account, terms, the fee, and Approve Submission. A publishing
+   agreement after acceptance may need a parent's signature.
 
 ## Update 2026-12-01: three things decide whether ARR January 2027 is possible
 
