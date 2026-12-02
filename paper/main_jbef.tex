@@ -1,0 +1,57 @@
+% Journal build for the Journal of Behavioral and Experimental Finance
+% (Elsevier). Same paper as main.tex: every section inline, nothing cut. It
+% differs in four ways, all set by \journaltrue and this preamble:
+%   - elsarticle in review mode (double spaced, line numbers), author-year
+%     references (elsarticle-harv), as Elsevier journals expect;
+%   - no byline: the manuscript is anonymised so it works under single or
+%     double anonymised review, and the name, affiliation, competing
+%     interests and CRediT roles go on the separate title page
+%     (jbef_titlepage.tex);
+%   - a 200-word abstract, keywords and JEL codes in elsarticle front matter,
+%     in place of the long abstract the reading build carries;
+%   - Elsevier's declarations (generative AI, data availability) before the
+%     references, from sec_jbef_declarations.tex.
+% anonaudit.py checks this PDF the same way it checks main_acl.pdf.
+\documentclass[review,12pt,authoryear]{elsarticle}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage{lineno}
+\usepackage[margin=1in]{geometry}
+
+% shared.tex sets a byline for the article class. elsarticle collects every
+% \author call into the front matter, so it is switched off here: the
+% manuscript stays anonymous and the title page names the author.
+\renewcommand{\author}[2][]{}
+\input{shared}
+\submissionfalse
+\journaltrue
+
+% At 12pt a few long numeric runs and file names no longer fit the line;
+% extra stretch lets TeX break them without editing the shared text.
+\setlength{\emergencystretch}{3em}
+
+\journal{Journal of Behavioral and Experimental Finance}
+
+% elsarticle's first-page footer adds the build date after the journal name,
+% which runs 2.6pt past the line at 12pt. A submission needs neither date nor
+% "Preprint" label, so the footer names the journal alone.
+\makeatletter
+\def\ps@pprintTitle{\let\@oddhead\@empty\let\@evenhead\@empty
+  \def\@oddfoot{\footnotesize\itshape Submitted to \@journal\hfill}%
+  \let\@evenfoot\@oddfoot}
+\makeatother
+
+\begin{document}
+\begin{frontmatter}
+% The title comes from shared.tex; elsarticle's \title appends, so it is
+% not repeated here.
+\input{jbef_abstract}
+\end{frontmatter}
+\linenumbers
+\input{body}
+\end{document}

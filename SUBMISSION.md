@@ -1,5 +1,40 @@
 # Where this paper can actually go
 
+## Update 2026-12-01 (late): target is now JBEF, files ready, NOT submitted
+
+ACL and the science fair are dropped (his call). Target: Journal of
+Behavioral and Experimental Finance (Elsevier). Backup if it declines: AI and
+Ethics (Springer). One journal at a time.
+
+Built and checked (`cd paper && make jbef`, add `VENVPY=python3` if there is
+no .venv):
+- `paper/main_jbef.pdf`: anonymised manuscript, elsarticle review layout,
+  12pt, line numbers, Elsevier author-year references, a 200-word abstract
+  with keywords and JEL codes (G41, G11, D91, C90, O33), and the generative
+  AI declaration and data availability statement before the references.
+  Passes the reference, overfull, numaudit and anonymity gates.
+- `paper/jbef_titlepage.pdf`: the only file with his name (affiliation,
+  email, ORCID, competing interests, funding, CRediT, SSRN preprint note).
+- `paper/jbef/highlights.txt` (5 bullets, each 85 characters or fewer) and
+  `paper/jbef/cover_letter.txt` (DRAFT).
+- Supplementary material: `scripts/make_anon_archive.py` builds
+  `dist/advisor-bias-study-anon.zip` from HEAD.
+- The SSRN version is untouched; `paper/main.pdf` is rebuilt only with
+  invisible line-break fixes, and is NOT to be re-uploaded.
+
+His steps, in order:
+1. Read and approve the cover letter, highlights, AI declaration
+   (`paper/sec_jbef_declarations.tex`) and CRediT line. Confirm the
+   author-role sentences are true.
+2. Read the 229 reason labels (2 to 3 hours).
+3. Open the JBEF guide for authors in his own browser (it refused automated
+   reads): confirm the abstract limit, single or double anonymised review,
+   and whether there is a submission fee. Pay nothing without checking.
+4. Create the Elsevier Editorial Manager account and submit himself:
+   manuscript PDF plus source, title page, highlights, cover letter, the
+   archive as supplementary material. The licence form may need a parent's
+   signature.
+
 ## Update 2026-12-01: three things decide whether ARR January 2027 is possible
 
 Checked on the official pages (aclrollingreview.org/cfp, /authors,

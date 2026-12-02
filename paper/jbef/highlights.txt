@@ -1,0 +1,5 @@
+Reasoning effort is set exogenously at three levels before the model sees the item.
+Three LLM advisors show a reversed disposition effect: more willing to sell losers.
+Higher effort shrinks the absolute bias in all nine qualifying confirmatory cases.
+Effort compresses the spread of bias across families rather than lowering the mean.
+A pre-registered second wave on fresh items replicates at about half the magnitude.

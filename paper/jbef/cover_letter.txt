@@ -1,0 +1,25 @@
+DRAFT. Read every line before sending; change anything that is not how you would say it.
+
+Dear Editors,
+
+I am submitting "Does Deliberation Debias? Exogenous Reasoning Effort and Behavioural Finance Bias in Large Language Model Portfolio Advisors" for consideration as a full-length article in the Journal of Behavioral and Experimental Finance.
+
+Language models are now used to give advice on positions investors already hold, and earlier studies show they carry behavioural biases. What those studies cannot say is whether deliberation reduces the bias, because they either compare different models or rely on the model's own description of its reasoning. This paper sets the reasoning budget exogenously, at three levels, before the model sees the question, and measures nine bias families with matched pairs that differ only in the cue. The main findings are a disposition effect that runs opposite to the human direction, and an effect of reasoning effort that compresses the spread of biases rather than lowering their average. The design was pre-registered, every amendment is dated, and a second wave on fresh items replicates the pattern at about half the size, which the paper shows is regression to the mean.
+
+I believe the paper fits the journal's scope because it applies the experimental methods of behavioural finance to a new kind of advisor, and its results bear directly on how AI advice to investors should be evaluated.
+
+Some points the editors should know:
+- An earlier version is posted as a preprint on SSRN (doi:10.2139/ssrn.7691604). The paper is not published elsewhere and is not under review at any other journal.
+- An AI assistant from the model family studied helped write the code and draft the text. The manuscript's AI declaration and Ethics Statement say exactly what it did, and every number in the paper is printed by a released script.
+- The prompts, raw responses and analysis code are supplied as supplementary material.
+- I declare no competing financial interest with the vendor whose models are studied.
+
+The manuscript is anonymised; my details are on the separate title page.
+
+Thank you for considering it.
+
+Sincerely,
+Vinay Batra
+Independent Researcher, Pennsylvania, United States
+vinaybprojects@gmail.com
+ORCID 0009-0007-6166-8265

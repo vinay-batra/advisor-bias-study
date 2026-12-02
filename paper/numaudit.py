@@ -72,7 +72,8 @@ def strip_latex(line):
 
 
 def main():
-    srcs = [p for pat in ("body.tex", "sec_*.tex", "tab_*.tex", "fig_*.tex")
+    srcs = [p for pat in ("body.tex", "jbef_abstract.tex", "sec_*.tex",
+                        "tab_*.tex", "fig_*.tex")
             for p in sorted(HERE.glob(pat))]
     if not srcs:
         raise SystemExit(f"no paper sources under {HERE}")

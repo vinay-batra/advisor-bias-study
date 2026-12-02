@@ -45,6 +45,26 @@ main_acl.pdf: main_acl.tex shared.tex body.tex refs.bib $(GENERATED) \
               $(PARTS) $(ACLSTYLE) $(FIGS)
 	$(TECTONIC) -X compile main_acl.tex --keep-logs --keep-intermediates --untrusted
 
+# Journal build for JBEF (Elsevier): anonymised manuscript plus a separate
+# title page. Not part of `all` or `check`, which stay the ACL pair.
+main_jbef.pdf: main_jbef.tex jbef_abstract.tex shared.tex body.tex refs.bib \
+               $(GENERATED) $(PARTS) $(FIGS)
+	$(TECTONIC) -X compile main_jbef.tex --keep-logs --keep-intermediates --untrusted
+
+jbef_titlepage.pdf: jbef_titlepage.tex
+	$(TECTONIC) -X compile jbef_titlepage.tex --untrusted
+
+# Builds both journal files and fails on an unresolved reference, a line past
+# the margin, a decimal no script printed, or a manuscript that names the
+# author.
+jbef: main_jbef.pdf jbef_titlepage.pdf
+	@! grep -qE "undefined" main_jbef.log || { grep -E "undefined" main_jbef.log; exit 1; }
+	@! grep -q "multiply defined" main_jbef.log || { grep "multiply defined" main_jbef.log; exit 1; }
+	@! grep -q "Overfull" main_jbef.log || { grep "Overfull" main_jbef.log; exit 1; }
+	@echo "main_jbef: no undefined references, no duplicate labels, no overfull lines"
+	@$(PYTHON) numaudit.py
+	@$(VENVPY) anonaudit.py main_jbef.pdf
+
 acl.sty: aclstyle/acl.sty
 	cp $< $@
 
@@ -84,5 +104,7 @@ clean:
 	rm -f main.pdf main.log main.blg main.aux main.bbl main.out main.xdv
 	rm -f main_acl.pdf main_acl.log main_acl.blg main_acl.aux main_acl.bbl \
 	      main_acl.out main_acl.xdv
+	rm -f main_jbef.pdf main_jbef.log main_jbef.blg main_jbef.aux main_jbef.bbl \
+	      main_jbef.out main_jbef.xdv jbef_titlepage.pdf
 
-.PHONY: all check clean pages
+.PHONY: all check clean pages jbef

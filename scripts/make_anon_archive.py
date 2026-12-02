@@ -57,7 +57,8 @@ EXCLUDE = {
     "paper/main_acl.pdf",
 }
 # Whole prefixes left out.
-EXCLUDE_PREFIX = ("paper/ARR_", "paper/AUTHOR_", "plans/", "isef/")
+EXCLUDE_PREFIX = ("paper/ARR_", "paper/AUTHOR_", "paper/jbef/",
+                  "paper/jbef_titlepage", "plans/", "isef/")
 
 REVIEW_LICENSE = """Review copy. Provided to the reviewers, area chairs and
 program committee of the venue this paper was submitted to, for the sole

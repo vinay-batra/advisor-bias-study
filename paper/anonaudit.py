@@ -24,7 +24,9 @@ import re
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-PDF = HERE / "main_acl.pdf"
+# The ACL submission build by default; the journal build passes its own PDF
+# (python3 paper/anonaudit.py main_jbef.pdf).
+PDF = HERE / (sys.argv[1] if len(sys.argv) > 1 else "main_acl.pdf")
 SHARED = HERE / "shared.tex"
 
 # A repository on a personal account de-anonymises as surely as a name, and

@@ -5,6 +5,11 @@
 % wants but a reviewer can reach by reference goes to the appendix rather
 % than being deleted. Set it in the venue preamble, never here.
 \newif\ifsubmission
+% \ifjournal is true only in the Elsevier journal build (main_jbef.tex). It
+% keeps the reading build's layout, everything inline, but drops the byline,
+% the abstract (elsarticle wants it in its own front matter) and the
+% acknowledgments, and points \repourl at the supplementary archive.
+\newif\ifjournal
 
 % Heading for a section that moves to the appendix in the submission build.
 % There the appendix supplies its own \section, so this prints nothing.
@@ -30,7 +35,9 @@
 % submission PDF, which is the one way this goes wrong at four in the morning.
 \newcommand{\repourl}{\ifsubmission%
 in the anonymised archive submitted as supplementary material\else%
-at \url{https://github.com/vinay-batra/advisor-bias-study}\fi}
+\ifjournal in the archive supplied as supplementary material with this
+submission\else%
+at \url{https://github.com/vinay-batra/advisor-bias-study}\fi\fi}
 
 % Long schema field names set in \texttt do not hyphenate, so a single one
 % can push a line past the margin. \us allows a break after an underscore

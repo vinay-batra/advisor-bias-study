@@ -1,3 +1,5 @@
+% The journal build sets its own, shorter abstract in elsarticle front matter.
+\ifjournal\else
 \begin{abstract}
 Language models are increasingly asked for advice about financial positions
 people already hold, and they carry measurable behavioural bias. Whether
@@ -35,6 +37,7 @@ also report that \texttt{temperature} is unavailable on these models, which
 makes this literature's fixed-temperature protocol unexecutable, and give a
 repeated-sampling replacement.
 \end{abstract}
+\fi
 
 \section{Introduction}
 \label{sec:intro}
@@ -681,8 +684,10 @@ appears and the magnitudes stronger.
   \centering
   \small
   % Default tabcolsep puts this 5.6pt over the measure in the single column
-  % reading build, where a table* is set to the full text width.
+  % reading build, where a table* is set to the full text width. The 12pt
+  % journal build needs a size smaller again.
   \setlength{\tabcolsep}{4pt}
+  \ifjournal\footnotesize\fi
   \begin{tabular}{@{}llcccc@{}}
     \toprule
     Model & Meas. & mean low $\rightarrow$ high & slope per step [95\% CI]
@@ -927,9 +932,11 @@ script behind each number here.
 \ifsubmission\input{sec_limitations}\input{sec_ethics}\fi
 % ACL asks for no acknowledgments in a review copy; the Ethics Statement
 % carries the AI-assistance disclosure in both builds.
-\ifsubmission\else\input{sec_ack}\fi
+% The journal build carries Elsevier's declarations instead; the parts that
+% could identify the author sit on its separate title page.
+\ifjournal\input{sec_jbef_declarations}\else\ifsubmission\else\input{sec_ack}\fi\fi
 
-\ifsubmission\else\bibliographystyle{plainnat}\fi
+\ifjournal\bibliographystyle{elsarticle-harv}\else\ifsubmission\else\bibliographystyle{plainnat}\fi\fi
 \bibliography{refs}
 
 \appendix
@@ -1022,9 +1029,9 @@ script behind each number here.
 \onecolumn
 \section{Reproducibility in detail}
 \label{app:repro}
-The confirmatory set is 9{,}720 responses, one row per \texttt{custom\_id}, in
-\texttt{data/responses.jsonl}, and the replication wave is a further 9{,}720
-rows in \texttt{data/responses\_wave2.jsonl}. The partial Opus rows of its
+The confirmatory set is 9{,}720 responses, one row per \texttt{custom\us id}, in
+\texttt{data/\allowbreak responses.jsonl}, and the replication wave is a further 9{,}720
+rows in \texttt{data/\allowbreak responses\us wave2.jsonl}. The partial Opus rows of its
 first collection, which \movedref{app:replication} describes, are kept verbatim
 in \texttt{data/\allowbreak responses\_\allowbreak wave2\_\allowbreak opus\_\allowbreak superseded.jsonl}, read by no
 analysis, so that their replacement can be checked. Pilot data are in \texttt{data/pilot/} and are never pooled with
